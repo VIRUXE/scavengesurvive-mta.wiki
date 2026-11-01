@@ -1,0 +1,1 @@
+Scavenge & Survive Reborn player wiki. Pages are being added.
