@@ -25,4 +25,4 @@ Hold a **Crowbar** and press `F` at the tent. After 3 seconds ("Packing tent") i
 - Put a [campfire or barbecue](Campfire-and-BBQ) beside it for a camp.
 - A tent has no lock, so anyone who finds it can open it.
 
-See also [Containers & Bags](Containers-and-Bags).
+See also [Containers & Bags](Containers-and-Bags). For other places to live, see [Houses & Trailers](Houses-and-Trailers): enterable houses, cabins and trailers, and the towable Airstream.

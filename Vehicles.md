@@ -34,7 +34,7 @@ Walk to the rear of an unlocked vehicle and press `F` to open the trunk. It work
 
 ## Trailers
 
-A truck with a hitch can tow a trailer of the same size class: the small hitch (cars and pickups such as the Bobcat, Patriot or Yosemite) tows the small Trailer and Airstream, the Linerunner's large hitch tows the Articulated trailer. Back up next to the trailer and press the secondary fire key; press it again to drop it. The Airstream is a walk-in caravan: open its door with `F`, lock it with a key or lock tool at the door, and see [Defences](Defences) and [Keypads](Keypads) for protecting it.
+A truck with a hitch can tow a trailer of the same size class: the small hitch (cars and pickups such as the Bobcat, Patriot or Yosemite) tows the small Trailer and Airstream, the Linerunner's large hitch tows the Articulated trailer. Back up next to the trailer and press the secondary fire key; press it again to drop it. The Airstream is a walk-in caravan: open its door with `F`, lock it with a key or lock tool at the door, and see [Defences](Defences) and [Keypads](Keypads) for protecting it. Some standing trailers in the world can also be entered; see [Houses & Trailers](Houses-and-Trailers).
 
 ## Overheating
 
