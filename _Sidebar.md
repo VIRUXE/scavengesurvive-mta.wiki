@@ -45,3 +45,5 @@
 - [Supply Drops](Supply-Drops)
 - [Code Hunt & Puzzles](Code-Hunt-and-Puzzles)
 - [Ladders & Ziplines](Ladders-and-Ziplines)
+- [Houses & Trailers](Houses-and-Trailers)
+- [Loot & Respawn](Loot-and-Respawn)

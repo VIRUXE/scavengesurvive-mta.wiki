@@ -78,5 +78,7 @@ The interface comes in ten languages. Choose yours with `/lang <code>`: `en`, `e
 - [Supply Drops](Supply-Drops)
 - [Code Hunt & Puzzles](Code-Hunt-and-Puzzles)
 - [Ladders & Ziplines](Ladders-and-Ziplines)
+- [Houses & Trailers](Houses-and-Trailers)
+- [Loot & Respawn](Loot-and-Respawn)
 
 Source and issue tracker: <https://github.com/VIRUXE/scavengesurvive-mta>
