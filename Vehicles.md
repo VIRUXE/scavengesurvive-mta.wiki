@@ -26,7 +26,7 @@ Every vehicle belongs to a **group** (Civilian, Industrial, Medical, Military, P
 - Nearly every vehicle is found damaged (health mostly 300 to 500 out of 1000), with panels, doors, lights and tyres broken at random.
 - Nearly every tank is almost empty; about one vehicle in ten holds more than a litre or so.
 - A vehicle with a damaged door and a tank is locked half of the time.
-- A vehicle that has been driven away from its spawn point and left alone for 3 days is removed. Every 5 minutes new vehicles appear at free spawn points away from players, to make up the loss.
+- A vehicle that has been driven away from its spawn point and left alone for 3 days is removed. New vehicles do not come back on restart but through a scarcity system: every 5 minutes the server earns a share of the missing vehicles and places them on cooled-down, free spawn points at least 150 m from any player. A vehicle you park still counts against the total. See [Loot & Respawn](Loot-and-Respawn) for the numbers.
 
 ## Trunk
 

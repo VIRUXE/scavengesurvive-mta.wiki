@@ -10,7 +10,7 @@ Scrap Metal is the raw material for building. Many items that have no other use 
 2. Fuel the machine: hold a Petrol Can and hold `F` at the machine (the tank takes up to 100).
 3. Hold `F` with empty hands to open the menu, then press Start.
 4. The machine cooks for 90 seconds per item plus up to 30 seconds, and uses 3.5 fuel per item. It needs enough fuel for every item inside.
-5. When it finishes, the items are replaced by Scrap Metal: one piece per point of scrap value in the table below. A single run gives at most 11 pieces. Items with no scrap value are destroyed.
+5. When it finishes, the items are replaced by Scrap Metal: one piece per point of scrap value in the table below. A single run gives at most 11 pieces, however much the load is worth. Items that are not in the table are worth nothing and are destroyed.
 
 ## Scrap values
 
@@ -127,4 +127,4 @@ The table lists the pieces of Scrap Metal each item yields. Many items are worth
 
 ## Refining
 
-A Refining Machine takes only Scrap Metal. Each Scrap Metal becomes one Refined Metal, using fuel in the same way.
+A Refining Machine takes only Scrap Metal. Each Scrap Metal becomes exactly one Refined Metal (12 in, 12 out), with the same cook time and fuel use as the Scrap Machine. It is built from a Gas Cylinder, Fluctuator Unit, Metal Panel, Motor and Power Supply, see [Constructing](Constructing).

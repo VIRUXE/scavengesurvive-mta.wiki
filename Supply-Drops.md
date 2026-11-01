@@ -1,6 +1,6 @@
 # Supply Drops
 
-Supply drops and weapons caches are loot hotspots the server creates while it runs. Both are announced in the chat, both attract fights, and both are a container you open like a trunk or a box ([Containers & Bags](Containers-and-Bags)).
+Supply drops and weapons caches are loot hotspots the server creates while it runs. Both are announced in the chat, both attract fights, and both are a container you open like a trunk or a box ([Containers & Bags](Containers-and-Bags)). They run on their own timers and do not count against the scarcity limits that govern ordinary loot and vehicles, see [Loot & Respawn](Loot-and-Respawn).
 
 ## Supply drops
 
