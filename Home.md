@@ -12,7 +12,7 @@ You have one character. Everything you own is a physical item that can be droppe
 
 1. **Register or log in.** On your first join you create an account; afterwards you log in with the same name and password. Change the password with [`/changepass`](Commands).
 2. **Spawn.** You start in a random set of clothes with almost nothing else. Loot and vehicles are spread around the map.
-3. **Find loot.** Walk up to an item on the ground and tap `F` to pick it up. It goes into your hands; open the inventory with `I` to see your hands, gear and bags. See [Controls](Controls) and [Inventory](Inventory).
+3. **Find loot.** Walk up to an item on the ground and tap `F` to pick it up. It goes into your hands; open the inventory with `H` to see your hands, gear and bags. See [Controls](Controls) and [Inventory](Inventory).
 4. **Keep yourself alive.** Eat and drink ([Food & Drink](Food-and-Drink)), stop bleeding ([Bleeding & Wounds](Bleeding-and-Wounds)), and watch your [Health](Health) and [Infection](Infection).
 5. **Get around.** Find a [vehicle](Vehicles), fuel it ([Fuel](Fuel)) and keep it locked ([Repairing & Locks](Repairing-and-Locks)).
 6. **Build up.** Combine and construct things ([Combining](Combining), [Constructing](Constructing)), pitch a [tent](Tent) and protect it with [defences](Defences) and [keypads](Keypads).

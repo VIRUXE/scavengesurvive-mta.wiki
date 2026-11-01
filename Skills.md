@@ -1,6 +1,6 @@
 # Skills
 
-Skills make the actions you repeat faster. Each skill is a value from 0 to 1, shown in the inventory under `Skills` (open the inventory with `I`).
+Skills make the actions you repeat faster. Each skill is a value from 0 to 1, shown in the inventory under `Skills` (open the inventory with `H`).
 
 ## How they work
 
