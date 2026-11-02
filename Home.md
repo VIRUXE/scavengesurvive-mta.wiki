@@ -25,6 +25,8 @@ The whole of San Andreas is open, divided into seven zones that decide how much 
 
 ### Start here
 
+- [Getting Started](Getting-Started)
+- [FAQ](FAQ)
 - [Account & Login](Account-and-Login)
 - [Controls](Controls)
 - [HUD](HUD)
