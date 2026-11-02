@@ -1,6 +1,8 @@
 **[Home](Home)** | [Controls](Controls) | [Item Catalogue](Item-Catalogue)
 
 **Start here**
+- [Getting Started](Getting-Started)
+- [FAQ](FAQ)
 - [Account & Login](Account-and-Login)
 - [Controls](Controls)
 - [HUD](HUD)

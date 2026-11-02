@@ -41,3 +41,5 @@ The server is linked to a Discord server.
 ## Discord Rich Presence
 
 With Discord open and Rich Presence allowed in MTA's settings, your Discord status shows the server's name, *Surviving*, how many players are online and how long you have been playing, with a **Join server** button for your friends. Nothing about your character or position is shared.
+
+See also [Radio](Radio), [Commands](Commands) and [Reports & Bans](Reports-and-Bans).

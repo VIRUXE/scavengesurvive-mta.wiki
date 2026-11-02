@@ -48,7 +48,7 @@ Hold a **Combat Knife** and press `F` at the pot:
 
 A Knife on an *Unknown* plant clears it with no crop.
 
-The crops are ordinary food ([Food and Drink](Food-and-Drink)): a Tomato gives 3 bites of 3 food and can be cooked; apples and oranges 4 bites of 4.5, a Lemon 4 bites of 4, a Banana 3 bites of 5.5. Tomato seeds give the most for the least water.
+The crops are ordinary food ([Food & Drink](Food-and-Drink)): a Tomato gives 3 bites of 3 food and can be cooked; apples and oranges 4 bites of 4.5, a Lemon 4 bites of 4, a Banana 3 bites of 5.5. Tomato seeds give the most for the least water.
 
 ## Moving a pot
 

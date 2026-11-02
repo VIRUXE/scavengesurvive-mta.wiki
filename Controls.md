@@ -5,7 +5,7 @@ The keys below are the defaults. The item keys (`F`, `N`, `Y`, `H`, `R`) are ord
 ## On foot
 
 | Action | Key | Notes |
-| --- | --- | --- |
+|:--|:--|:--|
 | Interact | `F` | Context sensitive, see the rows below. |
 | Pick up | `F` (tap) | Picks up the nearest item within 2 m. Hold `F` for 500 ms to pick up a bag, box, sign, body or plant pot, which a tap opens, reads or inspects instead; the same hold picks up a Welder or a gas cylinder lying by one, which a tap uses instead (see [Vehicle Armour](Vehicle-Armour)). `F` is also GTA's enter-vehicle key: it boards a vehicle only when there is nothing to use, pick up or open where you stand. |
 | Signs, bodies, plant pots | `F` (tap) | With empty hands: write on a sign, read who a body was, see a plant pot's state. See [Small Items](Small-Items) and [Gardening](Gardening). |
@@ -14,7 +14,7 @@ The keys below are the defaults. The item keys (`F`, `N`, `Y`, `H`, `R`) are ord
 | Machines | `F` | Tap opens the machine's container, hold opens its menu. See [Machines](Machines). |
 | Vehicle tools, trunk | `F` | With a vehicle tool in hand next to a vehicle, or standing behind a vehicle for its trunk. See [Repairing & Locks](Repairing-and-Locks). |
 | Bonnet, battery | `F` | With empty hands at the front of a vehicle: a tap opens or shuts the bonnet, a hold (500 ms) takes the battery out. With a Car Battery in hand, `F` fits it. See [Vehicles](Vehicles). |
-| Airstream door, gas mounts | `F` | At the trailer's door opens or closes it. At the A-frame: a Gas Bottle in hand goes onto a mount, empty hands take one off. See [Vehicles](Vehicles) and [Vehicle Armour](Vehicle-Armour). |
+| Airstream door, gas mounts | `F` | At the trailer's door opens or closes it. At the A-frame: a Gas Bottle in hand goes onto a mount, empty hands take one off. See [Houses & Trailers](Houses-and-Trailers). |
 | Vehicle armour | `F` | With a defence in hand at the Airstream: starts attaching it; `F` again fixes it where the ghost lies, `N` cancels. With the Welder's torch: welds; with an Angle Grinder: grinds. See [Vehicle Armour](Vehicle-Armour). |
 | Fishing | `F` (hold) | With a fishing rod: the longer you hold, the farther the cast (up to 10 s). Press `F` again to reel in. See [Fishing](Fishing). |
 | Ladders, ziplines | `F` | See [Ladders & Ziplines](Ladders-and-Ziplines). |
@@ -29,7 +29,7 @@ The keys below are the defaults. The item keys (`F`, `N`, `Y`, `H`, `R`) are ord
 ## In a vehicle
 
 | Action | Key | Notes |
-| --- | --- | --- |
+|:--|:--|:--|
 | Engine on / off | `Y` | Driver only. The engine needs fuel, a charged battery and a vehicle that is not wrecked, see [Vehicles](Vehicles). |
 | Lights on / off | `N` | Any seat. |
 | Radio | `R` | Opens the [radio](Radio) panel. If you hold a reloadable firearm, hold `R` for 600 ms instead (a tap reloads). |
@@ -40,7 +40,7 @@ The keys below are the defaults. The item keys (`F`, `N`, `Y`, `H`, `R`) are ord
 ## Poses and combat
 
 | Action | Key | Notes |
-| --- | --- | --- |
+|:--|:--|:--|
 | Sit | Hold crouch for 0.8 s while standing still | A short tap stays a normal crouch. |
 | Stand up | Crouch, sprint or jump | While sitting. |
 | Hands up / surrender | Sprint + crouch | Press again to lower your hands. See [Surrender & Disarm](Surrender-and-Disarm). |
@@ -49,7 +49,7 @@ The keys below are the defaults. The item keys (`F`, `N`, `Y`, `H`, `R`) are ord
 ## Chat and windows
 
 | Action | Key | Notes |
-| --- | --- | --- |
+|:--|:--|:--|
 | Chat | `T` | MTA's chat key; see [Chat](Chat) and [Commands](Commands). |
 | Voice | MTA's push-to-talk key | Heard within 40 m and by your chat mode's audience, see [Chat](Chat). |
 | Dialogs | `Enter` / `Escape` | The left and right button of any list or message box; `Escape` also closes the radio panel. See [HUD](HUD). |

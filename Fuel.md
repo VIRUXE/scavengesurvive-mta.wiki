@@ -1,5 +1,7 @@
 # Fuel
 
+![A fuel outlet: Petrol Cans at the pump and a Bobcat waiting](images/scenes/fuel.png)
+
 ![Petrol Can](images/items/1650_petrolcanm.png)
 
 Every motor vehicle has a fuel tank. With the engine running it burns fuel all the time, and more the faster you go; when the tank is empty the engine stops and will not start again. Boats and aircraft burn fuel too. The size of each tank is in the table on [Vehicles](Vehicles).

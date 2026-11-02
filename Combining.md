@@ -15,16 +15,16 @@ A recipe takes exactly two items. Ingredients marked *kept* stay with you; the o
 | Result | Ingredients | Notes |
 |:--|:--|:--|
 | Parachute Bag | Parachute, Combat Knife (kept) | |
-| Empty Molotov | Bottle, Dirty Bandage | Fill it with petrol to make a Petrol Bomb, see below |
+| Empty Molotov | Bottle, Dirty Bandage | Fill it with petrol to make a Molotov, see below |
 | Dirty Bandage | Clothes, Combat Knife (kept) | Cut up a spare set of [clothes](Clothes-and-Hats) |
 | Lock and Chain | Lock and Chain, Locksmith Kit | Cuts the lock so it can be used, see [Repairing & Locks](Repairing-and-Locks); a lock that is already cut is refused |
 
 ## Filling a Molotov
 
-An Empty Molotov is not filled by combining. Drop it, hold a [Petrol Can](Fuel) with petrol in it and press `F` next to the bottle: a little fuel is poured in and a Petrol Bomb lies there. See [Explosives](Explosives).
+An Empty Molotov is not filled by combining: drop it, hold a [Petrol Can](Fuel) with petrol in it and press `F` at the bottle, and 0.5 litres make it a throwable Molotov. See [Explosives](Explosives#molotov).
 
 ## Other crafting
 
 - More complex items (electronics, bombs, motors, panels) are made at a [Workbench](Workbench).
 - Furniture, machines, the Campfire and Workbench itself are built on the ground, see [Constructing](Constructing).
-- Phone-triggered bombs are linked to a phone by combining the phone with the bomb, see [Explosives](Explosives).
+- Phone-remote charges are not combined with the phone either: the two are synced with `F`, see [Explosives](Explosives).

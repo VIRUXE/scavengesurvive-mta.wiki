@@ -10,10 +10,10 @@ Six items are **furniture**: the Desk, Table, Barstool and Small Table hold item
 | Table | 14 | any number of items | on top, 0.80 m up |
 | Barstool | 8 | any number of items | on top, 0.48 m up |
 | Small Table | 10 | any number of items | on top, 0.45 m up |
-| Gun Case | 5 | one item of size 5 or less | displayed lying inside |
-| Cupboard | 5 | one item of size 5 or less | displayed lying inside |
+| Gun Case | 12 | one item of size 5 or less | displayed lying inside |
+| Cupboard | 12 | one item of size 5 or less | displayed lying inside |
 
-The Desk, Table, Barstool and Small Table are built on the ground with a Screwdriver from Wood Logs and Refined Metal (the Barstool also takes a set of Clothes); recipes, build times and takedown times are on [Constructing](Constructing). The Gun Case and Cupboard have no recipe.
+The Desk, Table, Barstool and Small Table are built on the ground with a Screwdriver from Wood Logs and Refined Metal (the Barstool also takes a set of Clothes); recipes, build times and takedown times are on [Constructing](Constructing). The Gun Case and Cupboard have no recipe and are not found as loot today.
 
 ## Desks, tables and stools
 
@@ -29,4 +29,4 @@ Each holds **one item**, shown lying inside, with its real model: a rifle on the
 - **Display:** hold the item and press `F` at the case. An item bigger than size 5 is refused with *Extra N slots required*. While the case shows an item, `F` with another item in hand does nothing.
 - **Take back:** with empty hands press `F` at the case. The item comes into your hands and the case is empty again.
 
-The displayed item is kept across restarts. The case never opens a container list like a box does; its one slot is worked only with `F`. For boxes, bags and other storage see [Containers and Bags](Containers-and-Bags).
+The displayed item is kept across restarts. The case never opens a container list like a box does; its one slot is worked only with `F`. For boxes, bags and other storage see [Containers & Bags](Containers-and-Bags).

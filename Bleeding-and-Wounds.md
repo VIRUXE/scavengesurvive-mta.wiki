@@ -1,4 +1,6 @@
-# Bleeding and Wounds
+# Bleeding & Wounds
+
+Every hit that draws blood leaves a wound and raises your bleed rate, and an untreated bleed is the commonest way to die. This page covers wounds, the bleed rate, what other players see of it and how to stop it; the items themselves are on [Medical](Medical).
 
 ## Wounds
 
@@ -19,7 +21,7 @@ Only the bleed rate is saved when you log out. If you log back in still bleeding
 
 ## Bleed rate
 
-Each wound adds to your bleed rate, a number from 0 to 1 that is capped at 1. Every weapon, ammunition type and body part has its own bleed; a headshot doubles it. Worn [Armour](Clothes-and-Hats) cuts the bleed of chest shots.
+Each wound adds to your bleed rate, a number from 0 to 1 that is capped at 1. Every weapon, ammunition type and body part has its own bleed; a headshot doubles it. Worn [Armour](Armour) cuts the bleed of chest shots.
 
 While the rate is above 0:
 

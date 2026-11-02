@@ -1,5 +1,7 @@
 # Vehicle Armour
 
+![The towable Airstream hitched behind a Bobcat, a Gas Bottle and a Welder beside it](images/scenes/airstream.png)
+
 ![Metal Panel](images/items/20301_imcmptrkdrl_las_def.png) ![Welder](images/items/20202_welder.png) ![Gas Cylinder](images/items/19816_oxygencylinder1.png) ![Angle Grinder](images/items/20206_grinder.png)
 
 Metal [defences](Defences) can be fixed onto the walk-in **Airstream** trailer (see [Vehicles](Vehicles)) and welded on with a Welder, so that its door cannot be forced open and the trailer cannot be blown up. No other vehicle takes armour today. For the trailer's door lock itself see [Repairing & Locks](Repairing-and-Locks).
@@ -31,15 +33,11 @@ An attached panel is **not yet armour**: it protects nothing, a Crowbar pries it
 
 ![Generator](images/items/20204_generator.png) ![Gas Bottle](images/items/20203_gas_bottle.png)
 
-Welding needs three things lying on the ground near each other:
+Welding needs a **Welder** lying on the ground, gas hooked up to it (a Gas Cylinder or Gas Bottle lying within 2.5 m) and a **Generator** with at least 5 fuel within 8 m. The Welder, its torch and the gas hook-up are described on [Tools](Tools#welder-and-welding-gas), the Generator on [Machines](Machines#generator); a Welder in your hands only says *Lay the Welder down and take its torch*, and gas in your inventory does not count.
 
-- a **Welder**: lay it down first (one in your hands only says *Lay the Welder down and take its torch*);
-- **gas** hooked up to the Welder: a **Gas Cylinder** (20 kg when full) or a **Gas Bottle** (11 kg) lying within 2.5 m of the Welder. With empty hands tap `F` at the gas (*Hook up to welder*); a hose is drawn between the two and tapping again unhooks it. One gas per Welder; picking up or moving either of them undoes the link. Gas in your inventory does not count;
-- **power**: a **Generator** with at least 5 fuel within 8 m of the Welder. Fuel it by holding `F` next to it with a Petrol Can in hand, see [Machines](Machines).
+With empty hands, tap `F` at the Welder to take its **torch** (*Take torch*; holding `F` picks the Welder up instead). The torch hangs on a 5 m lead: walking further, taking anything in your hands, getting into a vehicle or pressing `N` puts it back (*The torch went back on the Welder*).
 
-Then, with empty hands, tap `F` at the Welder to take its **torch** (*Take torch*; holding `F` picks the Welder up instead). The torch hangs on a 5 m lead: walking further, taking anything in your hands, getting into a vehicle or pressing `N` puts it back (*The torch went back on the Welder*).
-
-With the torch in hand press `F` at the trailer: the nearest attached panel within 1.6 m is welded on. The hold takes 8 seconds, shorter with the Repair [skill](Skills) (welding does not train it). Each weld burns 0.44 kg of gas per hitpoint the defence type can have (the table above) and 5 fuel from the Generator. Too little gas says *The gas hooked up to the Welder has too little left for this defence*; a missing generator *The Welder needs a fuelled Generator within 8 metres*.
+With the torch in hand press `F` at the trailer: the nearest attached panel within 1.6 m is welded on. The hold takes 8 seconds, shorter with the Repair [skill](Skills) (welding does not train it). Each weld burns 0.44 kg of gas per hit point the defence type can take (the table above) and 5 fuel from the Generator. Too little gas says *The gas hooked up to the Welder has too little left for this defence*; a missing generator *The Welder needs a fuelled Generator within 8 metres*.
 
 ## Fortified
 
@@ -56,9 +54,6 @@ With the torch in hand press `F` at the trailer: the nearest attached panel with
 
 ## Gas bottles on the trailer
 
-The Airstream has two propane mounts on its A-frame at the front. A trailer found in the world may already carry a bottle on either mount, with a random amount of gas (0.5 to 11 kg); the tanks are only visible while a mount holds a bottle.
+The bottles on the Airstream's two A-frame mounts are stored, not used: to weld with one, take it off and lay it next to the Welder. The mounts are described on [Houses & Trailers](Houses-and-Trailers#the-towable-airstream).
 
-- **Take one off**: with empty hands press `F` within 1.7 m of a filled mount. After 2.5 seconds the Gas Bottle is in your hands with its gas.
-- **Mount one**: with a Gas Bottle in hand press `F` at a free mount, 2.5 seconds.
-
-A mounted bottle is stored, not used: to weld with it, take it off and lay it next to the Welder.
+See also [Defences](Defences), [Tools](Tools) and [Repairing & Locks](Repairing-and-Locks).

@@ -28,13 +28,13 @@ Hunger falls every second, faster the faster you move:
 | Sprinting (faster) | 0.0088 |
 | In a vehicle | 0.0008 |
 
-A [food infection](Infection) adds 0.004 per second on top. See [Food and Drink](Food-and-Drink) for how to refill it.
+A [food infection](Infection) adds 0.004 per second on top. See [Food & Drink](Food-and-Drink) for how to refill it.
 
 Below 20 hunger you start to starve and lose `(20 - hunger) / 30` health per second, up to about 0.67 per second at 0 hunger. Starving is a cause of death.
 
 ## Ways to lose health
 
-- [Bleeding and wounds](Bleeding-and-Wounds): every wound adds to your bleed rate, which drains health each second.
+- [Bleeding & Wounds](Bleeding-and-Wounds): every wound adds to your bleed rate, which drains health each second.
 - Starvation, as above.
 - The drug Air (from an empty injector) costs 1 health on half the seconds; see [Drugs](Drugs).
 - Low health darkens the screen. [Painkillers and Adrenaline](Drugs) hide the darkness.
@@ -47,7 +47,7 @@ The Health Status panel shows your current chance as "% Unconscious".
 
 While you are unconscious other players can:
 
-- take the item from your hands with the interact key (see [Surrender and Disarm](Surrender-and-Disarm));
+- take the item from your hands with the interact key (see [Surrender & Disarm](Surrender-and-Disarm));
 - wake you at once by injecting you with an Adrenaline [injector](Drugs).
 
 ## Healing
@@ -61,4 +61,4 @@ Stop the bleed first, then heal. Bandages, Medkits and Doctor's Bags are covered
 
 ## Death
 
-When you die, everything you carry, wear or hold drops around your body and a body (Torso) item is left behind; see [Inventory](Inventory). Dying also resets your [skills](Skills). Quitting during a fight counts as dying: see [Combat Log](Combat-Log).
+At 0 health your character dies for good: everything it carried drops around a body and the next character starts from nothing, skills included. See [Death](Death). Quitting during a fight counts as dying: see [Combat Log](Combat-Log).

@@ -6,13 +6,7 @@ Everyone has a built-in radio for talking to other players; you do not need to c
 
 ## Chat channels
 
-| Channel | Command | Who hears you |
-|:--|:--|:--|
-| Local | `/l` | Players within 40 m. |
-| Global | `/g` | Everyone, except players who have turned global off with `/quiet`. |
-| Radio | `/r` | Players tuned to your frequency. |
-
-Type the command alone to switch to that channel, or add text (`/g hello`) to send a single line without switching. `/me <text>` sends an action line to people within 40 m. Your frequency is saved with your character; every new spawn starts in the global channel. Sending messages in rapid bursts mutes you for 30 seconds. Voice chat follows the channel too: players within 40 m hear you, and in the global or radio channel the matching audience hears you as well. See [Commands](Commands).
+The radio has three channels: local (`/l`, players within 40 m), global (`/g`, everyone) and radio (`/r`, everyone on your frequency). Who reads each, how the lines look, voice and the flood mute are on [Chat](Chat); the commands on [Commands](Commands). Your frequency is saved with your character, and every login starts in global.
 
 ## Frequencies
 

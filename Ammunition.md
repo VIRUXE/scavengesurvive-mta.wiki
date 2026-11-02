@@ -25,7 +25,7 @@ Each calibre has a base bleed rate that the bullet's wound starts from; see the 
 
 - **Bleed x** multiplies the bleed rate of the wound.
 - **Knockout x** multiplies the knockout chance.
-- **Penetration** is how much of a shot gets through [armour](Firearms): the bleed that reaches a player wearing armour is multiplied by it.
+- **Penetration** is how much of a shot gets through [Armour](Armour): the bleed that reaches a player wearing armour is multiplied by it.
 - **Rounds** is how many a full tin holds.
 
 <!-- table:ammo -->

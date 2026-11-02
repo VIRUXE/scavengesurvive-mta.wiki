@@ -6,14 +6,14 @@ Open the inventory with `H` (rebindable in MTA's key settings). It is the screen
 
 - **Centre:** a list of the items in your inventory, titled `Inventory (used/size)`. Each row reads `[size]Name`; free slots read `<Empty>`.
 - **Left:** the Health Status panel: a wound count for each of seven body parts (Head, Torso, Arm R, Arm L, Groin, Leg R, Leg L), red where you were last hit; `Bleed` (red unless it reads 0.00); `Hunger` in percent (yellow under 50, red under 20); `Food Infect` and `Wound Infect` when you have an [infection](Infection); each active [drug](Drugs); and, in the footer, your chance of being knocked unconscious by the next wound.
-- **Right:** six gear tiles, `HEAD`, `FACE`, `HAND`, `HOLSTER`, `TORSO` and `BACK`, each with a live, turning 3D model of the item in it and its name below (`<EMPTY>` otherwise). The `HAND` tile shows what you hold with its size, such as `(03) MEAT (UNCOOKED)`; `TORSO` shows the armour's points, `ARMOUR (73)`. Click a filled tile to take the item off, click an empty tile while holding a matching item to put it on, click `HAND` to put the held item away, and click `BACK` to switch to the contents of the worn bag. See [Clothes and Hats](Clothes-and-Hats), [Armour](Armour) and [Holster](Holster).
+- **Right:** six gear tiles, `HEAD`, `FACE`, `HAND`, `HOLSTER`, `TORSO` and `BACK`, each with a live, turning 3D model of the item in it and its name below (`<EMPTY>` otherwise). The `HAND` tile shows what you hold with its size, such as `(03) MEAT (UNCOOKED)`; `TORSO` shows the armour's points, `ARMOUR (73)`. Click a filled tile to take the item off, click an empty tile while holding a matching item to put it on, click `HAND` to put the held item away, and click `BACK` to switch to the contents of the worn bag. See [Clothes & Hats](Clothes-and-Hats), [Armour](Armour) and [Holster](Holster).
 - Extra rows at the bottom of the list: your worn bag (`Small Bag >`, `Backpack >` ...), `Skills` (see [Skills](Skills)) and `Radio` (see [Radio](Radio)). Opening a vehicle trunk or a container shows its contents next to yours, with `My Inventory >` to switch back.
 
 ## Capacity
 
 Your inventory has **6 slots**. Every item takes as many slots as its size (a size 3 item takes 3 slots); see [Item Sizes](Item-Sizes) and [Item Catalogue](Item-Catalogue). Items too big to put away, such as large crates, can only be carried in your hands, a vehicle or a box.
 
-A worn bag adds its own slots. When your inventory is full, items go into the bag; see [Containers and Bags](Containers-and-Bags) for the sizes.
+A worn bag adds its own slots. When your inventory is full, items go into the bag; see [Containers & Bags](Containers-and-Bags) for the sizes.
 
 ## Hands
 
@@ -61,6 +61,6 @@ Items lying in the world are shown within 150 m of you. Within 4 m each shows it
 
 ## Dropping everything
 
-`/dropall` drops everything you carry, wear and hold on the ground around you and raises your hands, without killing you. When you die, the same happens.
+`/dropall` drops everything you carry, wear and hold in a ring around you and raises your hands, without killing you; a death drops it the same way, plus a Clothes item and a body. See [Death](Death) and [Surrender & Disarm](Surrender-and-Disarm).
 
-Items land in a ring of 9 spots, 1.5 m around you, one every 40 degrees; beyond nine items they share spots. A worn bag keeps its contents. A death also leaves a Clothes item holding the skin you died in, and a body. Items dropped by a death disappear after a while, like loot, if nobody picks them up.
+See also [Item Sizes](Item-Sizes), [Containers & Bags](Containers-and-Bags) and [Holster](Holster).

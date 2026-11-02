@@ -1,5 +1,7 @@
 # Workbench
 
+![The Workbench with a Wrench, Hammer, Screwdriver, Welder, Scrap Metal and Refined Metal](images/scenes/workbench.png)
+
 ![Workbench](images/items/936_cj_df_worktop_2.png)
 
 A workbench is a work table with a 16-slot container. It is where the complex items are made: electronics, motors, bomb parts, locksmith gear and metal panels. Simple recipes are done by [Combining](Combining), and big built items by [Constructing](Constructing).
@@ -16,20 +18,7 @@ Making things trains the skill named after the result.
 
 ## Finding and building one
 
-Eleven workbenches stand at fixed places; if one is taken down or carried off it is put back when the server restarts. You can build your own with a Hammer from 2 Refined Metal and 4 Wood Logs, see [Constructing](Constructing) (the logs come from [trees](Trees-and-Wood)). Hold a Crowbar to take one down.
-
-### Where to find one
-
-| Zone | Places |
-|:--|:--|
-| Bone County | El Castillo del Diablo; the desert between Fort Carson and the Hunter Quarry; the bottom of the Hunter Quarry |
-| Flint County | Angel Pine; Flint Range; Beacon Hill |
-| Los Santos | Willowfield |
-| Red County | Blueberry Acres; Palomino Creek |
-| San Fierro | Doherty |
-| Tierra Robada | The middle of the county, where the "Tierra Robada Midland" supply drops land |
-
-The map of fixed items is on [World & Zones](World-and-Zones).
+Eleven workbenches stand at fixed places, most of them in the countryside; if one is taken down or carried off it is put back when the server restarts. The list and the map are on [World & Zones](World-and-Zones#fixed-items). You can build your own with a Hammer from 2 Refined Metal and 4 Wood Logs, see [Constructing](Constructing) (the logs come from [trees](Trees-and-Wood)). Hold a Crowbar to take one down.
 
 ## Recipes
 

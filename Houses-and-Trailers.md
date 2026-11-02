@@ -1,6 +1,8 @@
 # Houses & Trailers
 
-Buildings you can walk into. They are scenery that the map places in the world: you can enter them, shelter in them and fight in them, but they cannot be built, packed up or moved. For a shelter of your own see [Tent](Tent); for protecting a door see [Defences](Defences), [Keypads](Keypads) and [Repairing and Locks](Repairing-and-Locks).
+![Shelter: a town house, the log cabins and a trailer, all enterable](images/scenes/shelter.png)
+
+Buildings you can walk into. They are scenery that the map places in the world: you can enter them, shelter in them and fight in them, but they cannot be built, packed up or moved. For a shelter of your own see [Tent](Tent); for protecting a door see [Defences](Defences), [Keypads](Keypads) and [Repairing & Locks](Repairing-and-Locks).
 
 ## Houses
 
@@ -34,7 +36,7 @@ Nine kinds of trailer standing in the countryside are enterable. Each has panell
 | Los Santos area | 20 |
 | **Total** | **143** |
 
-These are the trailers standing in the open world. Trailers that the maps add are fitted with a door too, so more can be entered than this count.
+These are the trailers standing in the open world. The trailers the server itself adds to the map are fitted with a door too, so a few more can be entered than this count.
 
 | Trailer | Placed |
 |:--|--:|
@@ -58,10 +60,10 @@ A separate Airstream is a vehicle: a caravan that can be hitched, driven away an
 
 - **Towing.** A car or pickup with the small hitch tows it: back up next to it and press the secondary fire key (`Ctrl` / `Num 0`), press it again to drop it. See [Vehicles](Vehicles). It has no engine, fuel or trunk and cannot be driven by itself.
 - **Door.** Stand at the door on foot and press `F` to open or shut it. The door is solid when shut.
-- **Lock.** Its lock is at the door, not on a driver's side: keys, Locksmith kits, chains and break-in tools work within reach of the door, inside or outside. A locked door can always be opened from inside, so nobody is trapped. A [Keypad](Keypads) can be fitted to the door. See [Repairing and Locks](Repairing-and-Locks).
+- **Lock.** Its lock is at the door, not on a driver's side: keys, Locksmith kits, chains and break-in tools work within reach of the door, inside or outside. A locked door can always be opened from inside, so nobody is trapped. A [Keypad](Keypads) can be fitted to the door. See [Repairing & Locks](Repairing-and-Locks).
 - **Defences.** Metal panels can be fitted and welded onto it, so its door cannot be forced ([Defences](Defences)). The armour makes the trailer heavier and the tow slower; a blast eats the panels first.
 - **Room.** The room is about 2 m wide and 6.5 m long. Items lying on its floor ride with it while hitched, and stay where they lie when it is dropped. If the Airstream blows up, everything inside goes with it.
-- **Gas Bottles** (![](images/items/20203_gas_bottle.png)). Two propane mounts sit on the A-frame at the front. With a Gas Bottle in hand press `F` at a free mount to fit it; with empty hands press `F` at a filled mount to take the bottle off. A trailer that has never been filled starts with none, one or both bottles, with a random amount of gas. Nothing inside burns that gas yet: a stove and a heater are planned.
+- **Gas Bottles** (![](images/items/20203_gas_bottle.png)). Two propane mounts sit on the A-frame at the front; a bottle is only visible while a mount holds one. With a Gas Bottle in hand press `F` at a free mount to fit it (2.5 seconds); with empty hands press `F` within 1.7 m of a filled mount to take the bottle off with its gas (2.5 seconds). A trailer found in the world starts with none, one or both bottles, holding 0.5 to 11 kg each. Nothing inside burns that gas yet: a stove and a heater are planned, so for now the mounts only carry bottles, for welding ([Vehicle Armour](Vehicle-Armour)) or trade.
 - **Abandoned.** Like any vehicle, an Airstream nobody has touched for a while is removed. Opening its door or standing in it counts as use.
 
 ## Map

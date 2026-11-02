@@ -27,7 +27,7 @@ See [Firearms](Firearms) and [Melee Weapons](Melee-Weapons) for the weapons them
 
 ## The Shield
 
-A Shield on your back (holstered) blocks shots coming from behind you. Held in the hands it blocks shots coming from the front. Neither covers the head, and the legs are only covered when the shooter is crouching.
+A holstered Shield rides on your back and blocks shots coming from behind you; held in the hands it blocks shots from the front. The angles and what it does not cover are on [Small Items](Small-Items#shield).
 
 ## Losing it
 

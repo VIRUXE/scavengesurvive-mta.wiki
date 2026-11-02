@@ -37,7 +37,7 @@ Notes:
 - Refined Metal is made from scrap, see [Scrap](Scrap) and [Machines](Machines); the machines' Gas Cylinder, Motor, Power Supply and Fluctuator Unit are [Workbench](Workbench) recipes.
 - The Large Frame is laid flat as a [defence](Defences) when built.
 - **Key copy**: put a cut key, a blank key and a Motor on the ground. The blank key and the Motor are used up, the cut key stays, and the new key takes its cut. See [Repairing & Locks](Repairing-and-Locks).
-- A Campfire is described on [Campfire & BBQ](Campfire-and-BBQ), the machines on [Machines](Machines), the furniture and Workbench on [Workbench](Workbench).
+- A Campfire is described on [Campfire & BBQ](Campfire-and-BBQ), the machines on [Machines](Machines), the furniture on [Furniture](Furniture) and the Workbench on [Workbench](Workbench).
 - A Plot Pole marks a 20 m claimed territory around itself, see [Defences](Defences).
 
 ## Taking things down

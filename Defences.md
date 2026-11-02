@@ -1,5 +1,7 @@
 # Defences
 
+![A defence wall: a Metal Door between Metal Panels, with its Keypad and a Crowbar on the ground](images/scenes/doorway.png)
+
 Defences are the walls, doors and gates players build bases from. There are 11 kinds. Each starts as an ordinary item you drop; a tool turns it into a fixed, solid defence that nobody can pick up.
 
 ![Metal Door](images/items/18553_count_ammundoor.png) ![Metal Panel](images/items/20301_imcmptrkdrl_las_def.png) ![Metal Gate](images/items/19303_pd_jail_door02.png) ![Crate Door](images/items/20302_container_door_def.png) ![Corrugated Metal](images/items/2904_warehouse_door1.png) ![Ship Door](images/items/20303_freight_sfw_door_def.png) ![Insulated Doorway](images/items/19398_wall046.png) ![Insulated Panel](images/items/19371_wall019.png) ![Small Metal Panel](images/items/19843_metalpanel1.png) ![Wood Ramp](images/items/5153_stuntramp7_las2.png) ![Large Frame](images/items/19157_metallightbars1.png)

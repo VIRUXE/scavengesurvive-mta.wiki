@@ -46,19 +46,19 @@ Size 1. `F` with it in hand plays one of 25 random animations, tattoo-parlour po
 
 ## Hack Interface
 
-Size 1, made at the [Workbench](Workbench). Held at one of the keypads of the world's locked doors, such as those at [Area 69](Area-69), it tries the code for 10 seconds: 40 % of the time the door opens, otherwise it sparks, costing 5 health and a 3-second knockout. Entering any code with the device in hand uses it up. It does not work on [keypads](Keypads) that players fit to their own defences.
+Size 1, made at the [Workbench](Workbench). It cracks the keypads of [Area 69](Area-69) and nothing else: not the code hunt's lockup and not the [keypads](Keypads) players fit to their own defences. The 10 second hack, its 40 % chance and the spark that follows a failure are on [Area 69](Area-69#getting-a-code).
 
 ## Code
 
-Size 1. A piece of the four-digit code of the San Fierro lockup; the digit is in its name, `Code (7)`. See [Code Hunt and Puzzles](Code-Hunt-and-Puzzles).
+Size 1. A piece of the four-digit code of the San Fierro lockup; the digit is in its name, `Code (7)`. See [Code Hunt & Puzzles](Code-Hunt-and-Puzzles).
 
 ## Heart Shaped Box
 
-A tiny bag: size 1, **6 slots**, worn on the back like any bag (`Y` to put on, `N` with empty hands to take off; see [Containers and Bags](Containers-and-Bags)). One found as loot comes filled with a Dildo, Flowers, an Antiseptic Bandage and a Zorro Mask. One empty box always lies at sea near 2912, 2910 and is put back if it is carried off.
+A tiny bag: size 1, **6 slots**, worn on the back like any bag (`Y` to put on, `N` with empty hands to take off; see [Containers & Bags](Containers-and-Bags)). One found as loot comes filled with a Dildo, Flowers, an Antiseptic Bandage and a Zorro Mask. One empty box always lies at sea near 2912, 2910 and is put back if it is carried off.
 
 ## Bodies
 
-A death leaves a **Torso** (size 6, carried in both hands) where the player fell. With empty hands, tap `F` at it to read who it was and how they died. Hold a Combat Knife and press `F` at it to carve: after 3 seconds one raw **Meat** lies on the body. A body is carved only once, and not once it is a day old. Hold `F` for half a second to pick the body up. See [Death](Death).
+A death leaves a **Torso** (size 6, carried in both hands) where the player fell: tap `F` to read who it was, hold `F` to carry it, or carve one raw Meat from it with a Combat Knife. See [Death](Death#the-body).
 
 ## Camera, Spray Paint and Extinguisher
 
@@ -66,7 +66,7 @@ In your hands these are GTA's own camera (24 shots, no film to reload it with; i
 
 ## Christmas Hat
 
-A hat like any other; see [Clothes and Hats](Clothes-and-Hats).
+A hat like any other; see [Clothes & Hats](Clothes-and-Hats).
 
 ## No use yet
 

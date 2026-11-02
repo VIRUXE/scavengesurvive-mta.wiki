@@ -40,13 +40,14 @@ Sharp weapons bleed, blunt weapons knock out.
 | Spatula | 0.001 | 0 |
 | Mailbox, Stun Gun | 0 | - |
 
-The Chainsaw runs on petrol: press `F` at a Petrol Can on the ground to fuel it. It also fells trees for Wood Logs.
+The Chainsaw runs on petrol as a weapon: press `F` at a Petrol Can lying on the ground to fuel it. Felling trees for Wood Logs needs no petrol at all; see [Trees & Wood](Trees-and-Wood).
 
-The Stun Gun opens no wound. Hold it and press `F` at a Tool Battery lying on the ground to charge it (the battery is used up), and its next punch knocks the victim out for 60 seconds. See [Small Items](Small-Items).
+The Stun Gun opens no wound: charged from a Tool Battery, its next punch knocks the victim out for 60 seconds. See [Small Items](Small-Items#stun-gun).
 
 ## Knockouts
 
-The chance of a knockout grows with the weapon's knockout multiplier, with the number of wounds the victim already has and with their total bleed rate. Where you hit matters most: a blow to the head is far more likely to knock someone out than a blow to the body, and a worn hat cuts that chance. Knocked-out players can be woken with [medical](Medical) items.
-
+The chance of a knockout grows with the weapon's knockout multiplier, with the number of wounds the victim already has and with their total bleed rate. Where you hit matters most: a blow to the head is far more likely to knock someone out than a blow to the body, and a worn hat cuts that chance (see [Health](Health)). Knocked-out players can be woken with [medical](Medical) items, and robbed of what they hold ([Surrender & Disarm](Surrender-and-Disarm)).
 
 Many small melee items (Spatula, Fork, Pan and the like) have no other use but can be broken down in a [Scrap Machine](Scrap).
+
+See also [Firearms](Firearms), [Holster](Holster) and [Item Catalogue](Item-Catalogue).

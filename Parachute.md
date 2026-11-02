@@ -25,4 +25,4 @@ A parachute taken off on the ground is not spent, and neither is one you lose by
 
 ## Parachute Bag
 
-A Parachute combined with a Combat Knife (the knife is kept) makes a **Parachute Bag**, a 15-slot bag worn like any other bag; see [Combining](Combining) and [Containers and Bags](Containers-and-Bags). The parachute is used up in the making, so decide first whether you want the jump or the slots.
+A Parachute combined with a Combat Knife (the knife is kept) makes a **Parachute Bag**, a 15-slot bag worn like any other bag; see [Combining](Combining) and [Containers & Bags](Containers-and-Bags). The parachute is used up in the making, so decide first whether you want the jump or the slots.

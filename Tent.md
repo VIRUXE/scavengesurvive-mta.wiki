@@ -1,5 +1,7 @@
 # Tent
 
+![A camp at dusk: the pitched tent, a campfire and a BBQ, a backpack and crates](images/scenes/camp.png)
+
 ![Tent Pack](images/items/1279_craigpackage.png)
 
 A tent is a camouflaged shelter with its own 16-slot storage. It is carried as a **Tent Pack** (size 6) and pitched where you want it.

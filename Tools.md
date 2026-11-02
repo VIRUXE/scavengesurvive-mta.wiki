@@ -28,11 +28,11 @@ The **Welder** (size 6) welds metal defences onto the towable Airstream trailer;
 | Gas Cylinder | 5 | 20 kg | full |
 | Gas Bottle | 5 | 11 kg | 0.5 to 11 kg, shown in its name: `Gas Bottle (6.3/11 kg)` |
 
-A weld burns **0.44 kg of gas per hit point** of the defence welded on, so 2.2 kg for a 5-point panel; with too little gas hooked up nothing is welded and you are told so. The Gas Cylinder is also a part of the machines and the Plot Pole ([Constructing](Constructing)).
+A weld burns **0.44 kg of gas per hit point the defence type can take**, whatever damage the panel already carries, so 2.2 kg for a 5-point panel; with too little gas hooked up nothing is welded and you are told so. The Gas Cylinder is also a part of the machines and the Plot Pole ([Constructing](Constructing)).
 
-A Gas Bottle also mounts on the towable Airstream's A-frame, which has two mounts: hold the bottle and press `F` at the frame to mount it, and press `F` there with empty hands to take one off. A trailer you find may already carry bottles. See [Houses and Trailers](Houses-and-Trailers).
+A Gas Bottle can also ride on the two mounts of the towable Airstream's A-frame, where it is stored, not used; see [Houses & Trailers](Houses-and-Trailers).
 
-## Related pages
+## See also
 
 - Vehicle repair, locks and the Locksmith Kit, Electronic Lockpick and Welder: [Repairing & Locks](Repairing-and-Locks).
 - Every ground recipe and its tool: [Constructing](Constructing). Workbench recipes: [Workbench](Workbench).

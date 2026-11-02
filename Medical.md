@@ -1,5 +1,7 @@
 # Medical
 
+![Medical supplies: Dirty and Antiseptic Bandages, a Medkit, a Doctor's Bag, Pills and an Injector](images/scenes/medical.png)
+
 Medical items stop bleeding, close wounds, cure infections and apply [drugs](Drugs). Hold the item and hold `F`: a progress bar runs, and letting go cancels it. If another player stands within 1.5 m of you, you treat them; otherwise you treat yourself. Pills are always taken by yourself.
 
 ![Dirty Bandage](images/items/11747_bandage1.png) ![Antiseptic Bandage](images/items/11748_bandagepack1.png) ![Medkit](images/items/11736_medicalsatchel1.png) ![Doctor's Bag](images/items/11738_mediccase1.png) ![Pills](images/items/2709_pain_killer.png) ![Injector](images/items/2711_tatoo_needle.png)
@@ -19,7 +21,7 @@ The [Medical skill](Skills) shortens the bandage, medkit and bag times. The trea
 | Item | Size | Effect |
 |:--|--:|:--|
 | Dirty Bandage | 2 | Reduces the bleed rate and is used up. One time in three the wound becomes infected. Does nothing when there is no bleeding. |
-| Antiseptic Bandage | 2 | Reduces the bleed rate like a bandage and cures a [wound infection](Infection). Used up if it did either. New characters start with one. |
+| Antiseptic Bandage | 2 | Reduces the bleed rate like a bandage and cures a [wound infection](Infection). Used up if it did either. A character created after a death starts with one (see [Death](Death)). |
 | Medkit | 1 | Reduces the bleed rate and closes wounds: 1 to 2 on yourself, 2 to 3 on someone else. Used up. |
 | Doctor's Bag | 3 | Stops the bleeding completely, cures wound infection and closes wounds: 1 to 2 on yourself, 3 to 5 on someone else. Has up to 3 charges and is used up with the last one. Each charge also applies the bag's drug (antibiotic, painkiller, morphine or adrenaline). |
 | Pills | 1 | Antibiotics cure a food infection and, half the time, a wound infection. Painkillers give 10 health. LSD is a hallucinogen. The type is shown in the name, for example `Pills (LSD)`. |

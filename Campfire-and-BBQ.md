@@ -1,5 +1,7 @@
 # Campfire & BBQ
 
+![A camp at dusk: the pitched tent, a campfire and a BBQ, a backpack and crates](images/scenes/camp.png)
+
 Campfires and barbecues cook food. Food that can be cooked (the Food table on [Food & Drink](Food-and-Drink) marks which) is worth less when eaten raw, and some raw food can make you ill (see [Infection](Infection)). Cooked food shows `(Cooked)` in its name.
 
 ![Campfire](images/items/19632_firewood1.png) ![Barbecue](images/items/19831_barbeque1.png) ![Wood Log](images/items/19793_firewoodlog1.png)
@@ -10,7 +12,7 @@ Campfires and barbecues cook food. Food that can be cooked (the Food table on [F
 
 **Cooking:** hold a food item and press `F` at the fire. The food is placed on it and cooks for 1 minute. Once cooked, empty hands take it off the fire (not before it finishes). One food at a time cooks on a campfire.
 
-**Burning out:** a campfire burns for 10 minutes. In rain it burns for only 2 minutes, and 60% of the time it fizzles out at once. When it goes out it leaves 3 Burnt Logs (or 3 Wood Logs if the rain put it out right away). A campfire cannot be picked up.
+**Burning out:** a campfire burns for 10 minutes. In rain it burns for only 2 minutes, and 60 % of the time it fizzles out at once. When it goes out it leaves 3 Burnt Logs (or 3 Wood Logs if the rain put it out right away). A campfire cannot be picked up.
 
 ## Barbecue (BBQ)
 
@@ -26,3 +28,5 @@ An unlit BBQ gives its food back to empty hands, and then the BBQ itself can be 
 
 
 A Campfire's and BBQ's contents survive server restarts.
+
+See also [Food & Drink](Food-and-Drink), [Trees & Wood](Trees-and-Wood), [Fuel](Fuel) and [Tent](Tent).

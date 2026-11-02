@@ -1,5 +1,7 @@
 # Firearms
 
+![Every firearm laid out in rows with ammunition between them](images/scenes/arsenal.png)
+
 ![M9](images/items/346_colt45.png) ![Desert Eagle](images/items/348_desert_eagle.png) ![Shotgun](images/items/349_chromegun.png) ![MP5](images/items/353_mp5lng.png) ![M16](images/items/356_m4.png) ![Sniper](images/items/358_sniper.png)
 
 Every firearm takes one **calibre** of [ammunition](Ammunition). A gun holds a magazine (the rounds loaded in it) and can carry spare rounds in reserve. Its name in the inventory shows both: `M9 (10/7, 9mm, Hollow Point)` is a pistol with 10 in the magazine and 7 in reserve, loaded with 9mm Hollow Point rounds.
@@ -79,9 +81,8 @@ A hit is only counted inside the weapon's range (plus 5 m of tolerance):
 
 The Desert Eagle and Dog's Breath can hurt the same target only once every 0.8 s; other guns once every 0.1 s.
 
-## Armour and shields
+## Armour and the Shield
 
-- **Armour** is worn with `F`. Each piece has between 25 and 99 points. A shot to the chest passes only a fraction of its bleed (the ammo's penetration, shown in the ammo table) and wears the armour down; at 0 points it is broken. Armour does not cover the head, arms or legs.
-- **Shield**: held in your hands, it stops shots arriving from within 45 degrees of your front. Holstered on your back it stops shots from within 25 degrees of straight behind. It never covers the head, and covers the legs only when the shooter is crouching.
+A worn [Armour](Armour) vest lets only a fraction of a chest shot's bleed through (the ammunition's penetration) and wears down as it does; a [Shield](Small-Items#shield) held in the hands blocks shots from the front, and holstered on the back shots from behind.
 
 See also [Melee Weapons](Melee-Weapons), [Explosives](Explosives), [Aimshout](Aimshout) and [Surrender & Disarm](Surrender-and-Disarm).

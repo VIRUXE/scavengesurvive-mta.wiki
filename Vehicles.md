@@ -1,20 +1,14 @@
 # Vehicles
 
+![Common vehicles: Sentinel, Bobcat, Rumpo, Sanchez, Moonbeam and Yosemite](images/scenes/vehicles.png)
+
 ![Bobcat](images/vehicles/422_bobcat.png)
 
 Cars, trucks, bikes, boats and a few aircraft are scattered around the map. They are the fastest way to travel and their trunks carry a lot, but they need [fuel](Fuel), can be damaged and [repaired](Repairing-and-Locks), and may be locked.
 
 ## Driving
 
-| Key | In a vehicle |
-|:--|:--|
-| `Y` | Start or stop the engine (driver) |
-| `N` | Lights on or off |
-| `R` | Radio, see [Radio](Radio) |
-| Vehicle secondary fire (`Ctrl` / `Num 0` by default) | Hitch or drop a trailer (driver of a vehicle with a hitch) |
-| `/lock` or the Sub-mission control | Lock or unlock from inside |
-
-All keys can be rebound in the MTA settings, see [Controls](Controls). You cannot get in while carrying a bulky item (a wheel, a panel, a box) or while you are busy repairing or refuelling.
+`Y` starts or stops the engine (driver only), `N` switches the lights, `R` opens the [radio](Radio), `/lock` or GTA's sub-mission control locks the doors from inside, and the vehicle secondary fire key (`LCtrl` / `Num 0`) hitches a trailer; all of them follow your bindings, see [Controls](Controls). You cannot get in while carrying a bulky item (a wheel, a panel, a box) or while you are busy repairing or refuelling.
 
 The engine will not start with an empty tank, with a flat or missing battery (below), or when the vehicle is badly broken (health under 300). Below 450 health the engine can cut out while you drive faster than 30 km/h, more often the worse the damage. With the engine running the tank slowly drains, quicker at speed and at each type's own consumption; an empty tank stops the engine. When you get in as the driver a tip tells you how broken the vehicle is and which tool repairs it.
 
@@ -44,9 +38,7 @@ Every vehicle belongs to a **group** (Civilian, Industrial, Medical, Military, P
 - Nearly every vehicle is found damaged (health mostly 300 to 500 out of 1000), with panels, doors, lights and tyres broken at random.
 - Nearly every tank is almost empty; about one vehicle in ten holds more than a litre or so.
 - A vehicle with a damaged door and a tank is locked half of the time.
-- A vehicle that has been driven more than 100 m from its spawn point and then not used for 3 days is removed. Using it means getting in, opening the trunk, hitching it, using its walk-in door or standing in or on it.
-- A vehicle that blows up stays as a wreck for 30 seconds and is then gone for good; its spawn point cools down before it may hold a new one.
-- New vehicles do not come back on restart but through a scarcity system: every 5 minutes the server earns a share of the missing vehicles and places them on cooled-down, free spawn points at least 150 m from any player. A vehicle you park still counts against the total. See [Loot & Respawn](Loot-and-Respawn) for the numbers.
+- A vehicle driven away from its spawn point and then not used for 3 days is removed with its trunk, a wreck is gone 30 seconds after it blows up, and new vehicles come back slowly through the scarcity system, never within 150 m of a player; see [Loot & Respawn](Loot-and-Respawn).
 
 ## Trunk
 
@@ -56,7 +48,7 @@ Walk to the rear of an unlocked vehicle and press `F` to open the trunk. It work
 
 A truck with a hitch can tow a trailer of the same size class: the small hitch (cars and pickups such as the Bobcat, Patriot or Yosemite) tows the small Trailer and Airstream, the Linerunner's large hitch tows the Articulated trailer. Back up next to the trailer and press the secondary fire key; press it again to drop it. While you drive a vehicle with a hitch the key list shows `Hitch trailer` when a free trailer is in reach (the two vehicles' lengths plus a metre, centre to centre) and `Unhitch trailer` while towing; only the driver can hitch. A trailer torn off in a crash stays off until you hitch it again, but a trailer that comes loose from an empty truck is hooked back on by itself.
 
-The Airstream is a walk-in caravan: open its door with `F` (a locked door only opens from inside, and one with a keypad asks for its code), lock it with a key or lock tool at the door, and see [Repairing & Locks](Repairing-and-Locks), [Keypads](Keypads) and [Vehicle Armour](Vehicle-Armour) for protecting it. Everything lying inside a hitched Airstream rides along and is set down wherever it stops, and what is dropped or built inside it while it stands joins the cargo; if the trailer blows up, everything inside is destroyed. Armour on it slows the towing vehicle, and its A-frame carries two gas bottle mounts (see [Vehicle Armour](Vehicle-Armour)). Some standing trailers in the world can also be entered; see [Houses & Trailers](Houses-and-Trailers).
+The Airstream is a walk-in caravan with a door and a lock, room for cargo that rides along, two gas bottle mounts and a shell that takes [Vehicle Armour](Vehicle-Armour), which slows the towing vehicle. It is described on [Houses & Trailers](Houses-and-Trailers), together with the trailers standing around the map that can be entered but not towed.
 
 ## Overheating
 

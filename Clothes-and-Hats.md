@@ -1,4 +1,4 @@
-# Clothes and Hats
+# Clothes & Hats
 
 Your character wears four kinds of gear on top of their skin. Each has its own slot, shown as a tile on the right of the inventory ([Inventory](Inventory)).
 
@@ -7,7 +7,7 @@ Your character wears four kinds of gear on top of their skin. Each has its own s
 | Head | `HEAD` | hats and helmets |
 | Face | `FACE` | masks and bandanas |
 | Torso | `TORSO` | Armour |
-| Back | `BACK` | bags (see [Containers and Bags](Containers-and-Bags)) |
+| Back | `BACK` | bags (see [Containers & Bags](Containers-and-Bags)) |
 
 ![Cowboy Hat](images/items/18962_cowboyhat2.png) ![Army Helmet](images/items/19106_armyhelmet6.png) ![Gas Mask](images/items/19472_gasmask01.png) ![Armour](images/items/19515_swatagrey.png)
 
@@ -52,9 +52,7 @@ There are 24 wearable hats and helmets. All go on the head slot and can be worn 
 
 ### Bare heads under a hat
 
-Many skins carry their own headgear in the clothes themselves: the sheriffs, firefighters, police, SWAT, army, bikers, golfers, pilot, pizza and burger outfits and others. Putting a hat on top of those would show both. So while you wear a hat, such a skin is shown with its headgear removed and a bare head, and the hat sits on that head. This is done for 22 skins. Take the hat off and you look as before. Your character's skin does not change: the swap only affects how players see you, and it is shown to everyone around you.
-
-The bare heads of three police skins (4, 119 and 284) are still plain cut heads, not yet fully rebuilt like the other 19.
+Many skins carry their own headgear in the clothes themselves: the sheriffs, firefighters, police, SWAT, army, bikers, golfers, pilot, pizza and burger outfits and others. Putting a hat on top of those would show both. So while you wear a hat, such a skin is shown with its headgear removed and a bare head, and the hat sits on that head. This is done for 22 skins; the bare heads of three police skins are plainer than the rest. Take the hat off and you look as before. Your character's skin does not change: the swap only affects how players see you, and it is shown to everyone around you.
 
 A worn hat cuts the chance of a headshot knocking you out by 60 %.
 
@@ -73,7 +71,7 @@ Five masks and four bandanas go on the face slot, all size 1.
 
 ## Armour
 
-Armour carries a number of points, rolled between 25 and 99 when it is made, shown in its tile caption. A shot to the chest cuts the bleed depending on the ammunition's penetration and wears the points down. When they reach 0 the armour is spent. It does not protect against other body parts. See [Armour](Armour) for the full rules and [Bleeding and Wounds](Bleeding-and-Wounds).
+The `TORSO` slot takes Armour, a vest with 25 to 99 points that soaks up part of every chest shot until it is spent; see [Armour](Armour).
 
 ## Headshots knock gear off
 

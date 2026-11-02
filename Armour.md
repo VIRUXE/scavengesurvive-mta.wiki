@@ -38,4 +38,6 @@ Worked example: a vest with 60 points takes a chest hit that would bleed 0.30 fr
 
 ## Hats
 
-A hat is the head's counterpart: it does not change the damage, but it cuts the chance that a headshot knocks you out by 60 %, and a headshot knocks the hat and mask off. See [Clothes and Hats](Clothes-and-Hats) and [Health](Health).
+A hat is the head's counterpart: it does not change the damage, but it cuts the chance that a headshot knocks you out by 60 %; see [Clothes & Hats](Clothes-and-Hats).
+
+See also [Bleeding & Wounds](Bleeding-and-Wounds), [Firearms](Firearms) and [Vehicle Armour](Vehicle-Armour).

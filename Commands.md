@@ -7,7 +7,7 @@ Type commands in the chat box (`T`, then `/`). Staff commands are not listed her
 See [Account & Login](Account-and-Login).
 
 | Command | What it does |
-| --- | --- |
+|:--|:--|
 | `/changepass <old> <new>` | Changes your account password (4 to 32 characters). |
 | `/lang <code>` | Sets your language: `en`, `es`, `fr`, `pt`, `ptbr`, `ru`, `ro`, `id`, `bhs` or `cs`. Saved on your account. |
 | `/tooltips` | Turns the help tips on or off (see [HUD](HUD)). Saved on your account. |
@@ -16,7 +16,7 @@ See [Account & Login](Account-and-Login).
 ## Character
 
 | Command | What it does |
-| --- | --- |
+|:--|:--|
 | `/craft` | Crafts with what you hold and what is nearby (workbench or ground), or deconstructs with a crowbar in hand. See [Workbench](Workbench) and [Combining](Combining). |
 | `/recipes` | Opens the list of crafting recipes. |
 | `/dropall` | Drops everything you carry, wear and store on you around your feet, with your hands up, like a [death](Death) without dying. |
@@ -29,7 +29,7 @@ See [Account & Login](Account-and-Login).
 See [Chat](Chat) and [Radio](Radio).
 
 | Command | What it does |
-| --- | --- |
+|:--|:--|
 | `/g [text]`, `/global [text]` | Switches to global chat, or sends one global message. |
 | `/l [text]`, `/local [text]` | Switches to local chat (heard within 40 m), or sends one local message. |
 | `/r [text]` | Switches to radio chat, or sends one message to everyone on your frequency. |
@@ -42,7 +42,7 @@ See [Chat](Chat) and [Radio](Radio).
 ## Information
 
 | Command | What it does |
-| --- | --- |
+|:--|:--|
 | `/help` | Opens the help window. |
 | `/rules` | Shows the server rules. |
 | `/admins` | Lists the staff and who is online. |
@@ -55,7 +55,7 @@ See [Chat](Chat) and [Radio](Radio).
 See [Reports & Bans](Reports-and-Bans) and [Fair Play](Fair-Play).
 
 | Command | What it does |
-| --- | --- |
+|:--|:--|
 | `/report [name\|near\|killer] [reason]` | Reports a player to the staff. With no arguments a menu opens; `near` picks the closest player within 100 m, `killer` whoever last killed you. |
 | `/bug [description]` | Sends a bug report to the staff; without text a window asks for it. |
 | `/issues` | Lists the bug reports and opens one. |

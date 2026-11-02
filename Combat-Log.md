@@ -9,7 +9,7 @@ When another player wounds you, a 30 second window opens (the server can change 
 If you disconnect, quit or time out while the window is open **and the player who hit you is still online**:
 
 - everyone sees `<name> combat logged!` in chat;
-- your character dies on the spot: your items, worn gear and hands drop where you stood, exactly like a normal death (see [Inventory](Inventory));
+- your character dies on the spot: your items, worn gear and hands drop where you stood, exactly like a normal death (see [Death](Death));
 - your next login starts a new character, and your [skills](Skills) are gone.
 
 ## What does not count

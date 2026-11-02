@@ -48,7 +48,7 @@ With a **Combat Knife** in hand, `F` on the body **harvests** it: a 3 second hol
 
 ## Your next character
 
-`>Play Again<` spawns a new character at one of 14 spawn points on the shoreline, never the same one as your last spawn, wearing random clothes of a random gender.
+`>Play Again<` spawns a new character at one of 14 spawn points at the water's edge, never the same one as your last spawn, wearing random clothes of a random gender: the ocean shore west of San Fierro (Ocean Flats and the coast south of it) and of Whetstone, the south coast of Flint County, the river banks and lagoon shores of Red County, and the shores of Tierra Robada and of the bay at the south-west corner of Bone County.
 
 | Character | Health | Hunger | Starts with |
 |:--|--:|--:|:--|
@@ -64,3 +64,5 @@ Nothing else carries over: no items, no skills. Your account, language and passw
 The beaches a new character can wake up on.
 
 ![Map](images/map/spawns.png)
+
+See also [Health](Health), [Combat Log](Combat-Log) and [Getting Started](Getting-Started).

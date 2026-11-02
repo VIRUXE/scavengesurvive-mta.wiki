@@ -29,4 +29,4 @@ Both are made at a [Workbench](Workbench) with a Screwdriver. The Advanced Keypa
 ## Other keypads
 
 - A keypad can also be fitted to the door of a walk-in vehicle; see [Repairing & Locks](Repairing-and-Locks).
-- The doors of [Area 69](Area-69) and the code hunt's lockup ([Code Hunt & Puzzles](Code-Hunt-and-Puzzles)) have their own keypads and codes. A Hack Interface held at an Area 69 keypad tries random codes for 10 seconds: 40 % of the time the right code goes in, otherwise it sparks, costing 5 health and a 3-second knockout; the device is used up either way. It does nothing at the lockup's keypad or at keypads you fitted.
+- The doors of [Area 69](Area-69) and the code hunt's lockup ([Code Hunt & Puzzles](Code-Hunt-and-Puzzles)) have their own keypads and codes, with a flat 2 second wait between tries. The Hack Interface works only at Area 69's keypads, never at the lockup or at keypads you fitted; see [Area 69](Area-69#getting-a-code).

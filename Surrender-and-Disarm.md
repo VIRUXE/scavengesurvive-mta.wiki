@@ -1,8 +1,10 @@
-# Surrender and Disarm
+# Surrender & Disarm
+
+Not every meeting has to end in a shootout. You can raise your hands or drop everything to show you are no threat, and a player who is knocked out or cuffed can be relieved of what they hold. This page covers the hands-up pose, `/dropall`, disarming and Handcuffs.
 
 ## Hands up
 
-Hold **Sprint** and **Crouch** together (Space and C by default) to put your hands up. Do the same again to lower them.
+Hold **Sprint** and **Crouch** together (`Space` and `C` by default) to put your hands up. Do the same again to lower them.
 
 While your hands are up:
 
@@ -33,3 +35,5 @@ Handcuffs (size 1) let you restrain another player. You can only cuff someone wh
 The hold is cancelled if you let go of `F`, move more than a step (0.8 m) or change what you hold, if the target moves more than 2.5 m away, gets into a vehicle, picks something up or draws a weapon, or if either of you dies or leaves. Only one person can be cuffing a given player at a time.
 
 A cuffed player cannot fire, aim, jump, sprint, get into a vehicle (as driver or passenger), switch weapon or use the action key, and cannot pick up or use items, open the inventory or a container, take anything out of one, put their hands up or sit. They can still walk. Cuffing a player whose hands are up lowers them. The cuffs come off only when another player removes them.
+
+See also [Aimshout](Aimshout), [Health](Health) and [Death](Death).

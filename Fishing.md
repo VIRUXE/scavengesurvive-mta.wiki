@@ -27,6 +27,6 @@ Pressing `F` again reels the line in. Dropping the rod, dying or leaving the ser
 
 ## The catch
 
-The fish arrives as `Fish (Uncooked)`: 4 bites of 4.5 food, and raw it gives only 70 % of that and a [food infection](Infection). Cook it on a [Campfire or BBQ](Campfire-and-BBQ) first. See [Food and Drink](Food-and-Drink).
+The fish arrives as `Fish (Uncooked)`: 4 bites of 4.5 food, and raw it gives only 70 % of that and a [food infection](Infection). Cook it on a [Campfire or BBQ](Campfire-and-BBQ) first. See [Food & Drink](Food-and-Drink).
 
-A Fish is **size 9**, so it never fits the 6-slot [inventory](Inventory). Carry it in your hands, or put it in a bag of nine slots or more (Backpack, Medium Bag, Large Backpack, Parachute Bag or Travel Rucksack), a vehicle trunk or a box; see [Containers and Bags](Containers-and-Bags).
+A Fish is **size 9**, so it never fits the 6-slot [inventory](Inventory). Carry it in your hands, or put it in a bag of nine slots or more (Backpack, Medium Bag, Large Backpack, Parachute Bag or Travel Rucksack), a vehicle trunk or a box; see [Containers & Bags](Containers-and-Bags).

@@ -1,4 +1,4 @@
-# Food and Drink
+# Food & Drink
 
 Eating and drinking raise your hunger value (0 to 100, shown on the HUD and in the inventory as `Hunger`). Below 20 you start to lose health, see [Health](Health).
 
@@ -49,7 +49,7 @@ Food that can be cooked is labelled `(Uncooked)` or `(Cooked)` in its name.
 - Foods marked "Infects when raw" above also give you a [food infection](Infection).
 - Cooked food, and food that cannot be cooked, is always eaten at full value and never infects.
 
-With uncooked food in your hands next to a Campfire or Barbecue, `F` puts it on the fire instead of eating it. A Campfire cooks in 60 seconds and a Barbecue in 30. See [Campfire and BBQ](Campfire-and-BBQ).
+With uncooked food in your hands next to a Campfire or Barbecue, `F` puts it on the fire instead of eating it. A Campfire cooks in 60 seconds and a Barbecue in 30. See [Campfire & BBQ](Campfire-and-BBQ).
 
 ## Drinking
 

@@ -4,7 +4,7 @@ There are two infections, tracked separately. Both are listed in red in the inve
 
 ## Food infection
 
-Caused by eating raw food that can carry disease, mainly uncooked meat and fish. The [Food and Drink](Food-and-Drink) table lists which foods infect when raw. Cooking the food on a Campfire or Barbecue first makes it safe (see [Campfire and BBQ](Campfire-and-BBQ)).
+Caused by eating raw food that can carry disease, mainly uncooked meat and fish. The [Food & Drink](Food-and-Drink) table lists which foods infect when raw. Cooking the food on a Campfire or Barbecue first makes it safe (see [Campfire & BBQ](Campfire-and-BBQ)).
 
 Effect: your hunger drains faster (an extra 0.004 per second).
 

@@ -38,7 +38,7 @@ Times are the base time and what it becomes at skill 1.0.
 |:--|:--|:--|
 | Repair | repairing a vehicle | the repair hold, 3 s to 1.5 s; also the hold for welding armour onto a vehicle, 8 s to 4 s (welding does not train it) |
 | Construction | building a [defence](Defences), fitting a Motor or [keypad](Keypads) to a defence, fitting a keypad to a vehicle | building or removing a defence, 10 s to 5 s; fitting a Motor or keypad, 6 s to 3 s (removing a defence is sped up but does not train it) |
-| Medical | healing with a Dirty Bandage, Antiseptic Bandage, Medkit or Doctor's Bag, on yourself or another player (pills and injections do not count; see [Bleeding and Wounds](Bleeding-and-Wounds)) | the heal hold, 4 s to 2 s; reviving a knocked-out player, 6 s to 3 s |
+| Medical | healing with a Dirty Bandage, Antiseptic Bandage, Medkit or Doctor's Bag, on yourself or another player (pills and injections do not count; see [Bleeding & Wounds](Bleeding-and-Wounds)) | the heal hold, 4 s to 2 s; reviving a knocked-out player, 6 s to 3 s |
 | Fishing | a bite that lands on your line | the wait for a bite (30 to 120 s) is cut by up to half, and the chance a bite lands a fish rises from 30 % to 65 % |
 | Forestry | felling a tree with a Chainsaw | cutting speed: at 1.0 a tree takes half the time |
 | Endurance | covering distance on foot, see below | a running or sprinting jump goes further: its speed is multiplied by `1 + 1.3 x skill`, up to 2.3 times |

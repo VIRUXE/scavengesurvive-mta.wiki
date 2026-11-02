@@ -64,4 +64,4 @@ The walk-in Airstream trailer has its lock at its door. Keys, kits, chains and b
 
 ## Armour
 
-Metal [defences](Defences) can be attached to the Airstream trailer and welded on with a Welder. While one is welded on, the trailer cannot be damaged and both the Crowbar and the Electronic Lockpick are refused at its door (*The door is armoured, a crowbar will not work*). Attaching, welding, gas, power and grinding armour off again are on [Vehicle Armour](Vehicle-Armour).
+While a metal defence is welded onto the Airstream, the Crowbar and the Electronic Lockpick are refused at its door (*The door is armoured, a crowbar will not work*); see [Vehicle Armour](Vehicle-Armour).

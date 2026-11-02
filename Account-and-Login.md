@@ -29,12 +29,7 @@ Once you are in, your character loads where you left it, with its stats and inve
 
 ## Commands
 
-| Command | What it does |
-|:--|:--|
-| `/changepass <old> <new>` | Changes your password. The new one must be 4 to 32 characters; a wrong old password is refused. |
-| `/lang <code>` | Sets your language: `en`, `es`, `fr`, `pt`, `ptbr`, `ru`, `ro`, `id`, `bhs` or `cs`. Lines that are not translated yet show in English. |
-| `/tooltips` | Turns the help tips on or off (see [HUD](HUD)). |
-| `/welcome` | Shows the welcome text again. |
+`/changepass <old> <new>` changes your password (the new one must be 4 to 32 characters; a wrong old password is refused), `/lang <code>` sets your language (`en`, `es`, `fr`, `pt`, `ptbr`, `ru`, `ro`, `id`, `bhs` or `cs`; lines not translated yet show in English), `/tooltips` turns the help tips on or off and `/welcome` shows the welcome text again. All four are saved on your account; see [Commands](Commands).
 
 ## Bans
 
@@ -46,3 +41,5 @@ The server normally lets everyone in. When the staff turn the whitelist on, only
 
 - logging in while it is on and you are not listed prints *Whitelist active.* and *You are not in the whitelist.* and disconnects you;
 - if it turns on while you are playing, a countdown appears at the top of the screen, *Not whitelisted / Time remaining mm:ss*, and you are disconnected when it reaches zero (5 minutes by default). Being added to the list in the meantime stops it.
+
+See also [Getting Started](Getting-Started), [Death](Death) and [Commands](Commands).
