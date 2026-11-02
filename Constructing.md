@@ -7,7 +7,7 @@ Constructing builds larger items from parts lying on the ground: a campfire, fur
 1. Drop all the ingredients on the ground close together. Everything within about 2.5 m of you counts.
 2. Equip the tool the recipe asks for.
 3. Press the interact key (`F`) next to the pile, or type `/craft`. A progress bar runs for the build time and you work with your hands while it fills.
-4. The ingredients are used up and the new item stands where the parts lay. Most things can then be nudged into place, as with [defences](Defences).
+4. The ingredients are used up and the new item stands where the parts lay. Most things can then be nudged into place with the pad described under *Nudging into place* on [Defences](Defences); a Campfire, a Plot Pole and a key copy get no pad.
 
 If the pile does not match a recipe you are told *Cannot craft these items*. If it is a [Workbench](Workbench) recipe you are told you need a workbench. When the pile could make more than one thing, the recipe that uses the most items wins, so four Wood Logs and a Refined Metal make a Table, not a Desk. Building trains the matching [skill](Skills), which shortens later builds.
 
@@ -38,6 +38,7 @@ Notes:
 - The Large Frame is laid flat as a [defence](Defences) when built.
 - **Key copy**: put a cut key, a blank key and a Motor on the ground. The blank key and the Motor are used up, the cut key stays, and the new key takes its cut. See [Repairing & Locks](Repairing-and-Locks).
 - A Campfire is described on [Campfire & BBQ](Campfire-and-BBQ), the machines on [Machines](Machines), the furniture and Workbench on [Workbench](Workbench).
+- A Plot Pole marks a 20 m claimed territory around itself, see [Defences](Defences).
 
 ## Taking things down
 

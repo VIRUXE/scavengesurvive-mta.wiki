@@ -8,7 +8,9 @@ Three machines turn junk into useful material: the Scrap Machine, the Refining M
 | ![Refining Machine](images/items/943_generator_low.png) **Refining Machine** | Scrap Metal only | One Refined Metal per Scrap Metal |
 | ![Water Purifier](images/items/958_cj_chip_maker.png) **Water Purifier** | Bottles of sea water only | A bottle of clean water for every bottle, with the same amount |
 
-A Scrap Machine and a Refining Machine stand in the Flint County scrapyard (if one is taken down it comes back); you can build your own with a Screwdriver from the parts listed on [Constructing](Constructing). The Refining Machine needs a large Metal Panel among its parts, which is what tells it apart from the Scrap Machine. A built machine can be taken down with a Crowbar and gives its parts back.
+## Where to find one
+
+A Scrap Machine and a Refining Machine stand in the scrapyard in Whetstone, east of Mount Chiliad (in the Flint County zone, see [World & Zones](World-and-Zones)); if one is taken down or carried off it is put back when the server restarts. You can build your own with a Screwdriver from the parts listed on [Constructing](Constructing). The Refining Machine needs a large Metal Panel among its parts, which is what tells it apart from the Scrap Machine. A built machine can be taken down with a Crowbar and gives its parts back.
 
 ## Using a machine
 

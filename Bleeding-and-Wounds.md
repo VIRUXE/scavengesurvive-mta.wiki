@@ -4,12 +4,14 @@
 
 A hit that bleeds adds one wound to your count. Wounds come from:
 
-- bullets and melee hits (see [Firearms](Firearms) and [Melee Weapons](Melee-Weapons));
-- long falls (a leg wound, more likely the harder the landing);
-- being rammed or run over by a vehicle;
-- explosions.
+- bullets and melee hits (see [Firearms](Firearms) and [Melee Weapons](Melee-Weapons)): a headshot doubles the bleed and knocks your hat and mask off, worn [Armour](Armour) softens a chest shot, and a Shield can stop a shot outright;
+- long falls: a leg wound, more likely and heavier the harder the landing. A short drop does nothing;
+- being rammed or run over by a vehicle: a wound to the torso or a leg whose bleed grows with the vehicle's speed (about 0.04 at 50 km/h). Above 55 km/h you can also be knocked out, longer the faster the vehicle. The driver gets the credit, and the kill;
+- explosions: a wound to the torso or a leg, bleeding up to 0.5 right at the blast, with a very high chance of a knockout. See [Explosives](Explosives).
 
-Drowning knocks you out but leaves no wound, and fire only costs health.
+Drowning leaves no wound: every mouthful costs up to 10 health and knocks you out for 1.5 to 3 seconds. Fire only costs health, a tenth of what the flames would take.
+
+Every wound shows as action text, `Wounded: <body part>  -N hp`, with `(bleeding)` when it added to your bleed rate; the inventory's Health Status panel counts your wounds per body part.
 
 Wounds do not heal by themselves. They make a knockout more likely (see [Health](Health)) and slow how fast a bleed clots. A Medkit or Doctor's Bag removes wounds.
 
@@ -29,7 +31,11 @@ The Health Status panel in the inventory shows the rate as `Bleed: 0.00`. It is 
 
 ## What others see
 
-A bleeding character sprays blood and leaves blood pools behind. The higher the rate, the more often it shows; at 0.1 and above it always shows. Players in vehicles do not spray or leave pools.
+A bleeding character sprays blood from the chest and drops a pool of blood at their feet every second while the bleed shows. Whether it shows is re-rolled every second: the higher the rate, the more often it does, and at 0.1 and above it always does. A trail holds the last 15 pools of its owner, the oldest replaced by the newest; pools lie on the ground where they fell, everyone sees the same trail, and it stays for 10 minutes after its owner leaves the server. Players in vehicles, and staff on duty, do not spray or leave pools.
+
+## Tracers
+
+Tracer rounds (the *Tracer* ammunition of the 5.56 and .357 calibres, see [Ammunition](Ammunition)) draw a bright streak behind every shot that everyone can see: it appears 2 m past the muzzle and flies at 800 m/s to where the bullet lands, 6 m long. They give away where a shooter stands.
 
 ## Stopping the bleed
 

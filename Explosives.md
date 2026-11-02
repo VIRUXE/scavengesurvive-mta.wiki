@@ -25,11 +25,11 @@ Players near a blast are wounded in the torso or a leg and are usually knocked o
 | Proximity IED | Small | Proximity | 3 m | 2 |
 | Trip Mine IED | Small | Motion | 3 m | 2 |
 | Phone Remote IED | Small | Radio | 3 m | 2 |
-| Timed EMP | Emp | Timed | 12 m | 2 |
-| Proximity EMP | Emp | Proximity | 12 m | 2 |
-| Trip Mine EMP | Emp | Motion | 12 m | 2 |
-| Phone Remote EMP | Emp | Radio | 12 m | 2 |
-| Petrol Bomb | Incen | Timed | 5 m | 3 |
+| Timed EMP | EMP | Timed | 12 m | 2 |
+| Proximity EMP | EMP | Proximity | 12 m | 2 |
+| Trip Mine EMP | EMP | Motion | 12 m | 2 |
+| Phone Remote EMP | EMP | Radio | 12 m | 2 |
+| Petrol Bomb | Incendiary | Timed | 5 m | 3 |
 <!-- /table:explosives -->
 
 "Blast radius" is how far item and defence damage and the EMP reach.

@@ -46,7 +46,9 @@ Times are the base time and what it becomes at skill 1.0.
 
 ### Endurance
 
-Endurance gains once for every 500 m run or sprinted, every 200 m swum and every 10th jump on foot, and never twice within 10 seconds (a milestone crossed inside that window is lost). Walking, crouching, driving and falling do not count. `/mstats` shows how far you have moved each way this session; those counters reset when you log in, the skill does not.
+Endurance gains once for every 500 m run or sprinted, every 200 m swum and every 10th jump on foot, and never twice within 10 seconds (a milestone crossed inside that window is lost). Walking, crouching, driving and falling do not count. Each second is classed by how far you moved in it: 2.5 m or more is running and 5.5 m or more sprinting; less is walking, which earns nothing; crouching, swimming, driving and falling are counted on their own, and a second in which you moved more than 25 m on foot (75 m in a vehicle) is ignored.
+
+`/mstats` opens a window with the distance and time of this session for each kind of movement (walking, running, sprinting, crouching, swimming, driving, falling), your jumps and the time spent knocked out; those counters reset when you log in, the skill does not. See [Commands](Commands).
 
 ### Crafting skills
 

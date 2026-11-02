@@ -19,110 +19,110 @@ The table lists the pieces of Scrap Metal each item yields. Many items are worth
 <!-- table:scrap -->
 | Item | Scrap |
 |:--|--:|
-| Metal Panel | 16 |
-| Locker | 12 |
-| Ship Door | 12 |
-| Corrugated Metal | 9 |
-| Metal Frame | 8 |
-| Oil Drum | 8 |
-| Tool Box | 8 |
-| BBQ | 6 |
-| Generator | 6 |
-| Chainsaw | 5 |
-| Gear Box | 5 |
-| Crate Door | 4 |
-| Extinguisher | 4 |
-| Metal Gate | 4 |
-| Small Metal Panel | 4 |
-| Armour | 3 |
-| Gas Cylinder | 3 |
-| Metal Panel | 3 |
-| Sword | 3 |
-| Welder | 3 |
-| Bucket | 2 |
-| Capsule | 2 |
-| Computer | 2 |
-| Control Box | 2 |
-| Gas Bottle | 2 |
-| Golf Club | 2 |
-| Locksmith Kit | 2 |
-| Mailbox | 2 |
-| Oilcan | 2 |
-| Petrol Can | 2 |
-| Receiver | 2 |
-| Red Panel | 2 |
-| Sign | 2 |
-| Spade | 2 |
-| .308 Rounds | 1 |
-| .357 Rounds | 1 |
-| .357 Rounds | 1 |
-| .50 Rounds | 1 |
-| .50 Rounds | 1 |
-| 5.56 Rounds | 1 |
-| 5.56 Rounds | 1 |
-| 5.56 Rounds | 1 |
-| 7.62 Rounds | 1 |
-| 9mm Rounds | 1 |
-| 9mm Rounds | 1 |
-| Accelerometer | 1 |
-| Advanced Keypad | 1 |
-| Big Ass Sword | 1 |
-| Camera | 1 |
-| Car Battery | 1 |
-| Combat Knife | 1 |
-| Crowbar | 1 |
-| Data Interface | 1 |
-| Derpification Unit | 1 |
-| Electronic Lockpick | 1 |
-| Fishing Rod | 1 |
-| Flare Gun | 1 |
-| Flashlight | 1 |
-| Fluctuator Unit | 1 |
-| Flux Capacitor | 1 |
-| Fork | 1 |
-| Frying Pan | 1 |
-| Fuse Box | 1 |
-| Gas Mask | 1 |
-| Gyroscope Unit | 1 |
-| Hack Interface | 1 |
-| Hammer | 1 |
-| Handcuffs | 1 |
-| Hard Drive | 1 |
-| Headlight | 1 |
-| I/O Unit | 1 |
-| IR Controller | 1 |
-| Key | 1 |
-| Keypad | 1 |
-| Kitchen Knife | 1 |
-| Knife | 1 |
-| Knuckle Duster | 1 |
-| Laser Pointer | 1 |
-| Lighter | 1 |
-| Locator | 1 |
-| Lock and Chain | 1 |
-| Mobile Phone | 1 |
-| Motion Sensor | 1 |
-| Motor | 1 |
-| Padlock | 1 |
-| Pager | 1 |
-| Pan | 1 |
-| Power Supply | 1 |
-| Radio | 1 |
-| Rake | 1 |
-| Rockets | 1 |
-| Screwdriver | 1 |
-| Shotgun Shells | 1 |
-| Shotgun Shells | 1 |
-| Shotgun Shells | 1 |
-| Sledgehammer | 1 |
-| Spatula | 1 |
-| Starter Motor | 1 |
-| Storage Unit | 1 |
-| Stun Gun | 1 |
-| Timer Device | 1 |
-| Tool Battery | 1 |
-| Wrench | 1 |
-| Wrench | 1 |
+| [Metal Panel (`MetalFrame`)](Metal-Panel-MetalFrame) | 16 |
+| [Locker](Locker) | 12 |
+| [Ship Door](Ship-Door) | 12 |
+| [Corrugated Metal](Corrugated-Metal) | 9 |
+| [Metal Frame](Metal-Frame) | 8 |
+| [Oil Drum](Oil-Drum) | 8 |
+| [Tool Box](Tool-Box) | 8 |
+| [BBQ](BBQ) | 6 |
+| [Generator](Generator) | 6 |
+| [Chainsaw](Chainsaw) | 5 |
+| [Gear Box](Gear-Box) | 5 |
+| [Crate Door](Crate-Door) | 4 |
+| [Extinguisher](Extinguisher) | 4 |
+| [Metal Gate](Metal-Gate) | 4 |
+| [Small Metal Panel](Small-Metal-Panel) | 4 |
+| [Armour](Armour) | 3 |
+| [Gas Cylinder](Gas-Cylinder) | 3 |
+| [Metal Panel (`MetPanel`)](Metal-Panel-MetPanel) | 3 |
+| [Sword](Sword) | 3 |
+| [Welder](Welder) | 3 |
+| [Bucket](Bucket) | 2 |
+| [Capsule](Capsule) | 2 |
+| [Computer](Computer) | 2 |
+| [Control Box](Control-Box) | 2 |
+| [Gas Bottle](Gas-Bottle) | 2 |
+| [Golf Club](Golf-Club) | 2 |
+| [Locksmith Kit](Locksmith-Kit) | 2 |
+| [Mailbox](Mailbox) | 2 |
+| [Oilcan](Oilcan) | 2 |
+| [Petrol Can](Petrol-Can) | 2 |
+| [Receiver](Receiver) | 2 |
+| [Red Panel](Red-Panel) | 2 |
+| [Sign (`SignShot`)](Sign-SignShot) | 2 |
+| [Spade](Spade) | 2 |
+| [.308 Rounds](308-Rounds) | 1 |
+| [.357 Rounds (`Ammo357Tracer`)](357-Rounds-Ammo357Tracer) | 1 |
+| [.357 Rounds (`Ammo357`)](357-Rounds-Ammo357) | 1 |
+| [.50 Rounds (`Ammo50BMG`)](50-Rounds-Ammo50BMG) | 1 |
+| [.50 Rounds (`Ammo50`)](50-Rounds-Ammo50) | 1 |
+| [5.56 Rounds (`Ammo556HP`)](556-Rounds-Ammo556HP) | 1 |
+| [5.56 Rounds (`Ammo556Tracer`)](556-Rounds-Ammo556Tracer) | 1 |
+| [5.56 Rounds (`Ammo556`)](556-Rounds-Ammo556) | 1 |
+| [7.62 Rounds](762-Rounds) | 1 |
+| [9mm Rounds (`Ammo9mmFMJ`)](9mm-Rounds-Ammo9mmFMJ) | 1 |
+| [9mm Rounds (`Ammo9mm`)](9mm-Rounds-Ammo9mm) | 1 |
+| [Accelerometer](Accelerometer) | 1 |
+| [Advanced Keypad](Advanced-Keypad) | 1 |
+| [Big Ass Sword](Big-Ass-Sword) | 1 |
+| [Camera](Camera) | 1 |
+| [Car Battery](Car-Battery) | 1 |
+| [Combat Knife](Combat-Knife) | 1 |
+| [Crowbar](Crowbar) | 1 |
+| [Data Interface](Data-Interface) | 1 |
+| [Derpification Unit](Derpification-Unit) | 1 |
+| [Electronic Lockpick](Electronic-Lockpick) | 1 |
+| [Fishing Rod](Fishing-Rod) | 1 |
+| [Flare Gun](Flare-Gun) | 1 |
+| [Flashlight](Flashlight) | 1 |
+| [Fluctuator Unit](Fluctuator-Unit) | 1 |
+| [Flux Capacitor](Flux-Capacitor) | 1 |
+| [Fork](Fork) | 1 |
+| [Frying Pan](Frying-Pan) | 1 |
+| [Fuse Box](Fuse-Box) | 1 |
+| [Gas Mask](Gas-Mask) | 1 |
+| [Gyroscope Unit](Gyroscope-Unit) | 1 |
+| [Hack Interface](Hack-Interface) | 1 |
+| [Hammer](Hammer) | 1 |
+| [Handcuffs](Handcuffs) | 1 |
+| [Hard Drive](Hard-Drive) | 1 |
+| [Headlight](Headlight) | 1 |
+| [I/O Unit](IO-Unit) | 1 |
+| [IR Controller](IR-Controller) | 1 |
+| [Key](Key) | 1 |
+| [Keypad](Keypad) | 1 |
+| [Kitchen Knife](Kitchen-Knife) | 1 |
+| [Knife](Knife) | 1 |
+| [Knuckle Duster](Knuckle-Duster) | 1 |
+| [Laser Pointer](Laser-Pointer) | 1 |
+| [Lighter](Lighter) | 1 |
+| [Locator](Locator) | 1 |
+| [Lock and Chain](Lock-and-Chain) | 1 |
+| [Mobile Phone](Mobile-Phone) | 1 |
+| [Motion Sensor](Motion-Sensor) | 1 |
+| [Motor](Motor) | 1 |
+| [Padlock](Padlock) | 1 |
+| [Pager](Pager) | 1 |
+| [Pan](Pan) | 1 |
+| [Power Supply](Power-Supply) | 1 |
+| [Radio](Radio) | 1 |
+| [Rake](Rake) | 1 |
+| [Rockets](Rockets) | 1 |
+| [Screwdriver](Screwdriver) | 1 |
+| [Shotgun Shells (`AmmoBuck`)](Shotgun-Shells-AmmoBuck) | 1 |
+| [Shotgun Shells (`AmmoFlechette`)](Shotgun-Shells-AmmoFlechette) | 1 |
+| [Shotgun Shells (`AmmoHomeBuck`)](Shotgun-Shells-AmmoHomeBuck) | 1 |
+| [Sledgehammer](Sledgehammer) | 1 |
+| [Spatula](Spatula) | 1 |
+| [Starter Motor](Starter-Motor) | 1 |
+| [Storage Unit](Storage-Unit) | 1 |
+| [Stun Gun](Stun-Gun) | 1 |
+| [Timer Device](Timer-Device) | 1 |
+| [Tool Battery](Tool-Battery) | 1 |
+| [Wrench (`Spanner`)](Wrench-Spanner) | 1 |
+| [Wrench (`Wrench`)](Wrench-Wrench) | 1 |
 <!-- /table:scrap -->
 
 ## Refining

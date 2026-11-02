@@ -25,21 +25,22 @@ A container holds items whose sizes add up to at most its capacity. A size 3 ite
 The list below shows every item grouped by size.
 
 <!-- table:sizes -->
-| Size | Items | Which |
+Five items of each size; the [Item Catalogue](Item-Catalogue) lists every item with its size.
+
+| Size | Items | Examples |
 |--:|--:|:--|
-| 1 | 127 | .308 Rounds, Accelerometer, Apple Juice, Banana, Bandana, Beanie, Boater Hat, Bottle, Bowler Hat, Boxing Gloves, Bread, Briquettes, Bucket Hat, Burger, Burger Hat, Cake Slice, Can, Captain's Cap, Cereal, Champagne, Christmas Hat, Code, Combat Knife, Cowboy Hat, Cross, Data Interface, Derpification Unit, Desert Eagle, Detergent, Devil Mask, Dildo, Empty Molotov, Fire Helmet, Fishy Fingers, Fluctuator Unit, Flux Capacitor, Fork, Gardener's Hat, Gas Mask, Golf Cap, Green Apple, Grinding Disc, Gyroscope Unit, Hack Interface, Ham, Handcuffs, Hard Drive, Headlight, Heart Shaped Box, Hockey Mask, Hotdog, I/O Unit, IR Controller, Ice Cream, Ice Cream Bars, Injector, Ketchup, Key, Keycard, Kitchen Knife, Knife, Knuckle Duster, Laser Pointer, Lemon, Lighter, Locator, Lock and Chain, M9, M9 SD, Meat, Medkit, Microphone, Milk Bottle, Milk Carton, Mobile Phone, Motion Sensor, Motorcycle Helmet, Mustard, Note, Orange, Orange Juice, Padlock, Pager, Pills, Pilot's Cap, Pizza Hat, Police Cap, Police Helmet, Power Supply, Pre-War Money, Pussy Mask, Radio, Rancher's Hat, Red Apple, Refined Metal, Scrap Metal, Screwdriver, Sheriff's Hat, Spatula, Spray Paint, Steak, Storage Unit, Straw Hat, Stun Gun, Swat Helmet, Taco, Tomato, Tool Battery, Trucker Cap, Wedding Cake, Whisky, Wine, Witches Hat, Wood Log, Wrapped Meat, Wrench, Zorro Mask |
-| 2 | 72 | .357 Rounds, .50 Rounds, 9mm Rounds, Advanced Keypad, Antiseptic Bandage, Army Helmet, Baton, Boot, Bucket, Burger, Camera, Car Battery, Clothes, Computer, Control Box, Crowbar, Detonator, Dirty Bandage, Dog's Breath, Dynamite, Electronic Lockpick, Fireworks, Flare, Flare Gun, Flashlight, Flowers, Frying Pan, Fuse Box, Grenade, Hammer, IED, Keypad, Loaf of Bread, Mac 10, Molotov, Motor, Night Vision, Oilcan, Pan, Phone Remote EMP, Phone Remote IED, Phone Remote TNT, Pissh Box, Pizza, Proximity EMP, Proximity IED, Proximity TNT, Remote Bomb, Sawnoff, Sebastian, Seeds, Shotgun Shells, Small Bag, Starter Motor, TNT, Teargas, Tec 9, Thermal Vision, Timed EMP, Timed IED, Timed TNT, Timer Device, Top Hat, Trip Mine EMP, Trip Mine IED, Trip Mine TNT, Wrench |
-| 3 | 34 | 5.56 Rounds, 7.62 Rounds, Angle Grinder, Baseball Bat, Big Ass Sword, Bin Bag, Burnt Log, Cane, Capsule, Daypack, Doctor's Bag, Doormat, Easter Egg, Flag, Golf Club, Locksmith Kit, Mailbox, Meat, Nailbat, Petrol Bomb, Petrol Can, Pizza, Pizza Box, Plot Pole, Receiver, Rubbish Bag, Shotgun, Sign, Spade, Trash Bag, Unknown |
-| 4 | 24 | Armour, Backpack, Broom, Cardboard Box, Carton, Crate, Extinguisher, Fruit Crate, Holdall, Leg, MP5, Medium Bag, Open Cardboard Box, Open Carton, Packing Box, Plant Pot, Pool Cue, Rockets, Shipping Box, Small Box, Small Crate, Spas 12, Suitcase, Sword |
-| 5 | 21 | AK-47, Campfire, Chainsaw, Dice, Gas Bottle, Gas Cylinder, Gear Box, Large Backpack, M16, M77-RM, Medium Box, Model 70, Oil Drum, Pumpkin, Red Panel, Rifle, Sniper, The Len-Knocks, Travel Rucksack, WASR-3, Wheel |
-| 6 | 16 | BBQ, Big Crate, Fishing Rod, Heatseeker, Large Box, Large Carton, Parachute, Parachute Bag, RPG, Rake, Sign, Tent Pack, Torso, Weapon Crate, Welder, Wooden Crate |
-| 7 | 4 | Flamer, Minigun, Sledgehammer, Tool Box |
-| 8 | 5 | Barstool, Generator, Insulated Panel, Shield, Small Amp |
-| 9 | 4 | Crate Door, Fish, Metal Door, Plank |
-| 10 | 7 | Corrugated Metal, Insulated Doorway, Metal Gate, Metal Panel, Ship Door, Small Table |
-| 11 | 2 | Small Metal Panel, Wood Ramp |
-| 12 | 7 | Cupboard, Gun Case, Locker, Refining Machine, Scrap Machine, Water Purifier, Workbench |
-| 14 | 4 | Desk, GarageDoor, Metal Frame, Table |
-| 20 | 1 | LargeFrame |
-| 99 | 1 | VEHICLE_WEAPON |
+| 1 | 127 | [.308 Rounds](308-Rounds), [Accelerometer](Accelerometer), [Apple Juice](Apple-Juice), [Banana](Banana), [Bandana](Bandana-BandanaBl) |
+| 2 | 72 | [.357 Rounds](357-Rounds-Ammo357), [.50 Rounds](50-Rounds-Ammo50), [9mm Rounds](9mm-Rounds-Ammo9mm), [Advanced Keypad](Advanced-Keypad), [Antiseptic Bandage](Antiseptic-Bandage) |
+| 3 | 34 | [5.56 Rounds](556-Rounds-Ammo556), [7.62 Rounds](762-Rounds), [Angle Grinder](Angle-Grinder), [Baseball Bat](Baseball-Bat), [Big Ass Sword](Big-Ass-Sword) |
+| 4 | 24 | [Armour](Armour), [Backpack](Backpack), [Broom](Broom), [Cardboard Box](Cardboard-Box), [Carton](Carton) |
+| 5 | 21 | [AK-47](AK47), [Campfire](Campfire), [Chainsaw](Chainsaw), [Dice](Dice), [Gas Bottle](Gas-Bottle) |
+| 6 | 16 | [BBQ](BBQ), [Big Crate](Big-Crate), [Fishing Rod](Fishing-Rod), [Heatseeker](Heatseeker), [Large Box](Large-Box) |
+| 7 | 4 | [Flamer](Flamer), [Minigun](Minigun), [Sledgehammer](Sledgehammer), [Tool Box](Tool-Box) |
+| 8 | 5 | [Barstool](Barstool), [Generator](Generator), [Insulated Panel](Insulated-Panel), [Shield](Shield), [Small Amp](Small-Amp) |
+| 9 | 4 | [Crate Door](Crate-Door), [Fish](Fish), [Metal Door](Metal-Door), [Plank](Plank) |
+| 10 | 7 | [Corrugated Metal](Corrugated-Metal), [Insulated Doorway](Insulated-Doorway), [Metal Gate](Metal-Gate), [Metal Panel](Metal-Panel-MetPanel), [Ship Door](Ship-Door) |
+| 11 | 2 | [Small Metal Panel](Small-Metal-Panel), [Wood Ramp](Wood-Ramp) |
+| 12 | 7 | [Cupboard](Cupboard), [Gun Case](Gun-Case), [Locker](Locker), [Refining Machine](Refining-Machine), [Scrap Machine](Scrap-Machine) |
+| 14 | 4 | [Desk](Desk), [Garage Door](Garage-Door), [Metal Frame](Metal-Frame), [Table](Table) |
+| 20 | 1 | [Large Frame](Large-Frame) |
 <!-- /table:sizes -->

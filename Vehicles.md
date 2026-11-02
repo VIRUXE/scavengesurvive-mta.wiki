@@ -16,7 +16,25 @@ Cars, trucks, bikes, boats and a few aircraft are scattered around the map. They
 
 All keys can be rebound in the MTA settings, see [Controls](Controls). You cannot get in while carrying a bulky item (a wheel, a panel, a box) or while you are busy repairing or refuelling.
 
-The engine will not start with an empty tank or when the vehicle is badly broken (health under 300). Below 450 health the engine can cut out while you drive faster than 30 km/h, more often the worse the damage. With the engine running the tank slowly drains, quicker at speed and at each type's own consumption; an empty tank stops the engine.
+The engine will not start with an empty tank, with a flat or missing battery (below), or when the vehicle is badly broken (health under 300). Below 450 health the engine can cut out while you drive faster than 30 km/h, more often the worse the damage. With the engine running the tank slowly drains, quicker at speed and at each type's own consumption; an empty tank stops the engine. When you get in as the driver a tip tells you how broken the vehicle is and which tool repairs it.
+
+## Battery
+
+![Car Battery](images/items/20208_car_battery.png)
+
+Every vehicle with an engine under a bonnet has a battery: cars, trucks, vans, helicopters and planes. Motorbikes, bicycles, boats and the open vehicles without doors (BF Injection, Bandito, Baggage...) have none and need none.
+
+- A vehicle found in the world holds a charge of 15 to 100 %. Below 10 % the engine will not turn over (*The battery is flat*), and a vehicle with no battery does not start at all.
+- **Parked**: nothing is lost for 24 hours after the engine last ran; after that the charge drops 1 % per hour.
+- **Running**: the engine charges the battery, 10 % per minute while driving (above 5 km/h) and a quarter of that while idling, so an empty battery is full after about ten minutes on the road.
+- **Headlights** left on with the engine off drain 12 % per hour from the first second; below 10 % they go out. With the engine off the lights only come on with a battery of 10 % or more.
+
+The **bonnet** of an unlocked vehicle opens and shuts with a tap of `F` at the front with empty hands (a locked vehicle says *The bonnet is locked: unlock the vehicle first*). With the bonnet open:
+
+- hold `F` (half a second) with empty hands to take the battery out: a 3 second job, after which the **Car Battery** is in your hands, labelled with its charge (*Car Battery (63%)*). The engine stops if it was running.
+- press `F` with a Car Battery in hand to fit it, 3 seconds. A vehicle that already has one says so.
+
+A Car Battery (size 2) keeps its charge while carried or lying about; a loose one found as loot holds 15 to 100 %. Swapping a flat battery for a charged one from another vehicle is the quick way to get a car going.
 
 ## Types and spawning
 
@@ -26,7 +44,9 @@ Every vehicle belongs to a **group** (Civilian, Industrial, Medical, Military, P
 - Nearly every vehicle is found damaged (health mostly 300 to 500 out of 1000), with panels, doors, lights and tyres broken at random.
 - Nearly every tank is almost empty; about one vehicle in ten holds more than a litre or so.
 - A vehicle with a damaged door and a tank is locked half of the time.
-- A vehicle that has been driven away from its spawn point and left alone for 3 days is removed. New vehicles do not come back on restart but through a scarcity system: every 5 minutes the server earns a share of the missing vehicles and places them on cooled-down, free spawn points at least 150 m from any player. A vehicle you park still counts against the total. See [Loot & Respawn](Loot-and-Respawn) for the numbers.
+- A vehicle that has been driven more than 100 m from its spawn point and then not used for 3 days is removed. Using it means getting in, opening the trunk, hitching it, using its walk-in door or standing in or on it.
+- A vehicle that blows up stays as a wreck for 30 seconds and is then gone for good; its spawn point cools down before it may hold a new one.
+- New vehicles do not come back on restart but through a scarcity system: every 5 minutes the server earns a share of the missing vehicles and places them on cooled-down, free spawn points at least 150 m from any player. A vehicle you park still counts against the total. See [Loot & Respawn](Loot-and-Respawn) for the numbers.
 
 ## Trunk
 
@@ -34,11 +54,13 @@ Walk to the rear of an unlocked vehicle and press `F` to open the trunk. It work
 
 ## Trailers
 
-A truck with a hitch can tow a trailer of the same size class: the small hitch (cars and pickups such as the Bobcat, Patriot or Yosemite) tows the small Trailer and Airstream, the Linerunner's large hitch tows the Articulated trailer. Back up next to the trailer and press the secondary fire key; press it again to drop it. The Airstream is a walk-in caravan: open its door with `F`, lock it with a key or lock tool at the door, and see [Defences](Defences) and [Keypads](Keypads) for protecting it. Some standing trailers in the world can also be entered; see [Houses & Trailers](Houses-and-Trailers).
+A truck with a hitch can tow a trailer of the same size class: the small hitch (cars and pickups such as the Bobcat, Patriot or Yosemite) tows the small Trailer and Airstream, the Linerunner's large hitch tows the Articulated trailer. Back up next to the trailer and press the secondary fire key; press it again to drop it. While you drive a vehicle with a hitch the key list shows `Hitch trailer` when a free trailer is in reach (the two vehicles' lengths plus a metre, centre to centre) and `Unhitch trailer` while towing; only the driver can hitch. A trailer torn off in a crash stays off until you hitch it again, but a trailer that comes loose from an empty truck is hooked back on by itself.
+
+The Airstream is a walk-in caravan: open its door with `F` (a locked door only opens from inside, and one with a keypad asks for its code), lock it with a key or lock tool at the door, and see [Repairing & Locks](Repairing-and-Locks), [Keypads](Keypads) and [Vehicle Armour](Vehicle-Armour) for protecting it. Everything lying inside a hitched Airstream rides along and is set down wherever it stops, and what is dropped or built inside it while it stands joins the cargo; if the trailer blows up, everything inside is destroyed. Armour on it slows the towing vehicle, and its A-frame carries two gas bottle mounts (see [Vehicle Armour](Vehicle-Armour)). Some standing trailers in the world can also be entered; see [Houses & Trailers](Houses-and-Trailers).
 
 ## Overheating
 
-The Rhino's gun overheats. With the engine running every shot adds 20 heat, which cools by 10 a second when you stop. You are warned above 32 and the vehicle blows up above 40, so fire in short bursts.
+The Rhino's gun overheats. A red heat bar appears at the bottom of the screen while you drive it. With the engine running every shot adds 20 heat, and heat falls by 10 a second at all times. Above 32 the bar reads *Overheating!*; above 40 an explosion goes off on the vehicle and the heat starts again from zero, so fire in short bursts.
 
 ## All vehicles
 
@@ -115,3 +137,9 @@ Fuel tank is in litres, trunk in slots, spawn chance in percent.
 | ![](images/vehicles/456_yankee.png) | Yankee | truck | Industrial | 60 L | 80 | 40 |
 | ![](images/vehicles/554_yosemite.png) | Yosemite | truck | Civilian | 60 L | 44 | 70 |
 <!-- /table:vehicles -->
+
+## Map
+
+Every vehicle spawn point, coloured by group.
+
+![Map](images/map/vehicles.png)

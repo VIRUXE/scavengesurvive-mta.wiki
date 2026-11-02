@@ -42,7 +42,7 @@ Sharp weapons bleed, blunt weapons knock out.
 
 The Chainsaw runs on petrol: press `F` at a Petrol Can on the ground to fuel it. It also fells trees for Wood Logs.
 
-The Stun Gun opens no wound. Hold it and press `F` at a Car Battery lying on the ground to charge it (the battery is used up), and its next punch knocks the victim out for 60 seconds.
+The Stun Gun opens no wound. Hold it and press `F` at a Tool Battery lying on the ground to charge it (the battery is used up), and its next punch knocks the victim out for 60 seconds. See [Small Items](Small-Items).
 
 ## Knockouts
 

@@ -28,4 +28,11 @@ If the tank is already full you are told so; an empty can is refused. A full tan
 
 - Small vehicles and bikes use little fuel; trucks and aircraft have big tanks but burn a lot. Check the table on [Vehicles](Vehicles) before you pick one.
 - Carry a spare can in your bag or trunk.
+- An empty tank is not the only reason an engine refuses to start: it also needs a charged battery, see [Vehicles](Vehicles).
 - Lock a fuelled vehicle you leave behind, see [Repairing & Locks](Repairing-and-Locks).
+
+## Map
+
+Fuel stations (yellow), with the workbenches and machines.
+
+![Map](images/map/fixtures.png)

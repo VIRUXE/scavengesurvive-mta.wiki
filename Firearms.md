@@ -28,7 +28,6 @@ Every firearm takes one **calibre** of [ammunition](Ammunition). A gun holds a m
 | Heatseeker | RPG | 1 | 0 | 6 | 0 m/s |
 | Minigun | 5.56mm | 100 | 1 | 7 | 853 m/s |
 | Camera | Film | 24 | 4 | 2 | 1337 m/s |
-| VEHICLE_WEAPON | 5.56mm | 0 | 1 | 99 | 750 m/s |
 | AK-47 | 7.62 | 30 | 1 | 5 | 715 m/s |
 | M77-RM | .357 | 1 | 9 | 5 | 823 m/s |
 | Dog's Breath | .50 | 1 | 9 | 2 | 888.8 m/s |

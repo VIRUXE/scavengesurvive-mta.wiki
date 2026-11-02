@@ -53,7 +53,29 @@ With uncooked food in your hands next to a Campfire or Barbecue, `F` puts it on 
 
 ## Drinking
 
-Hold a drink container (a Bottle, a Can, a Milk Carton, a Petrol Can and so on) and hold `F`. Each sip takes 1 second and 0.2 litres; keep holding to keep drinking. Letting go or moving stops it, and an empty container says it is empty. The container's name shows what is inside: `Bottle (Water 0.4/0.50)` or `Bottle (Empty)`.
+![Bottle](images/items/1543_cj_beer_b_2.png) ![Can](images/items/2601_cj_juice_can.png) ![Milk Carton](images/items/19569_milkcarton1.png) ![Orange Juice](images/items/19563_juicebox1.png)
+
+Hold a container with something drinkable in it (a Bottle, a Can, a Milk Carton, a juice box, a bottle of wine and so on) and hold `F`. Each sip takes 1 second and 0.2 litres; keep holding to keep drinking. Letting go, moving more than a step or changing what you hold stops it, and an empty container says *It is empty*. You cannot drink in a vehicle or while knocked out, and only from your hands: `Use` on a container in the inventory list does nothing. The container's name shows what is inside and how much: `Bottle (Water 0.4/0.50)` or `Bottle (Empty)`.
+
+A **Petrol Can** is never drunk from: `F` with one in hand fills it at a pump or pours it into a vehicle, machine, barbecue or Empty Molotov ([Fuel](Fuel)). The Oilcan and the Detergent bottle can be drunk, at the cost shown below.
+
+### Containers
+
+| Container | Holds | Found with |
+|:--|--:|:--|
+| Bottle | 0.5 L | Water (most often), Orange Juice, Carbonated Water, Lemon Juice, Lemonade or Orangeade |
+| Can | 0.33 L | the same as a Bottle |
+| Milk Bottle | 0.57 L | Milk |
+| Milk Carton | 1 L | Milk |
+| Apple Juice | 1 L | Apple Juice |
+| Orange Juice | 1 L | Orange Juice |
+| Wine | 0.75 L | Red Wine or White Wine |
+| Whisky | 1.5 L | Whiskey |
+| Champagne | 1.5 L | Champagne |
+| Detergent | 0.33 L | Turpentine |
+| Oilcan | 16 L | Oil |
+| Petrol Can | 20 L | Petrol |
+| Ketchup, Mustard | 0.5 L | nothing: always empty |
 
 Hunger gained per sip:
 
@@ -79,3 +101,9 @@ Not everything that fills a container is drinkable. Some liquids **cost** hunger
 | Turpentine, Hydrochloric Acid, Thermite Mix | -101 |
 
 Hunger cannot go below 0, but a large penalty empties it at once and may start you starving.
+
+### Other uses of a bottle
+
+- Water from a Bottle or Can waters a Plant Pot: `F` at the pot pours 0.1 L into it, and with a pot within reach that comes before drinking. See [Gardening](Gardening).
+- Petrol poured from a Petrol Can into an Empty Molotov makes a Molotov; see [Explosives](Explosives).
+- The Water Purifier turns bottles of sea water into bottles of water; see [Machines](Machines).

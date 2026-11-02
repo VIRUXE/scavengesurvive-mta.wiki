@@ -20,6 +20,7 @@ The wrong tool says *You need another tool*. When you get into the driver's seat
 
 - **Tyres**: hold a Wheel and stand by a burst or missing tyre (not at the rear). The nearest damaged tyre is replaced and the Wheel is used up.
 - **Headlights**: hold a Headlight at the front. A broken light is replaced and the item is used up.
+- **Battery**: with empty hands a tap of `F` at the front opens the bonnet; the battery comes out and goes in from there. See [Vehicles](Vehicles).
 
 ## Locks
 
@@ -61,11 +62,6 @@ Any occupant can lock or unlock a vehicle without a key with `/lock` or the vehi
 
 The walk-in Airstream trailer has its lock at its door. Keys, kits, chains and break-in tools work within reach of the door, inside or outside. A [Keypad](Keypads) or Advanced Keypad can be fitted to the door (a 6 second job at the door, the item is used up) and then takes a four digit code.
 
-## Armour and welding
+## Armour
 
-Metal [defences](Defences) can be fitted to the Airstream trailer and welded on, so that its door cannot be forced.
-
-- **Attach**: hold a defence at the trailer and press `F`; a ghost shows where it will sit. `F` fixes it, `N` cancels. Only metal panels, gates and the Crate and Ship Doors can be welded on.
-- **Weld**: lay a Welder on the ground, tap `F` at it to take its torch (hold `F` to pick the Welder up) and press `F` at an attached panel. A weld takes 8 seconds and uses welding gas, hooked up from a Gas Cylinder or Gas Bottle lying within 2.5 m of the Welder, and fuel from a Generator within 8 m (see [Machines](Machines)).
-- **Fortified**: while a panel is welded on the trailer cannot be destroyed, and the Crowbar and Electronic Lockpick are refused at the door.
-- **Remove**: a Crowbar pries off an unwelded panel in 3 seconds. An Angle Grinder takes a welded panel off in six 20 second passes, each using a Tool Battery charge and wearing a Grinding Disc.
+Metal [defences](Defences) can be attached to the Airstream trailer and welded on with a Welder. While one is welded on, the trailer cannot be damaged and both the Crowbar and the Electronic Lockpick are refused at its door (*The door is armoured, a crowbar will not work*). Attaching, welding, gas, power and grinding armour off again are on [Vehicle Armour](Vehicle-Armour).

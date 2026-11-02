@@ -26,8 +26,16 @@ The interface comes in ten languages. Choose yours with `/lang <code>`: `en`, `e
 
 ## Contents
 
+### Start here
+
+- [Account & Login](Account-and-Login)
 - [Controls](Controls)
+- [HUD](HUD)
 - [Commands](Commands)
+- [Chat](Chat)
+- [Death](Death)
+- [Fair Play](Fair-Play)
+- [Reports & Bans](Reports-and-Bans)
 
 ### Character
 
@@ -40,6 +48,7 @@ The interface comes in ten languages. Choose yours with `/lang <code>`: `en`, `e
 - [Inventory](Inventory)
 - [Holster](Holster)
 - [Clothes & Hats](Clothes-and-Hats)
+- [Armour](Armour)
 - [Aimshout](Aimshout)
 - [Surrender & Disarm](Surrender-and-Disarm)
 - [Combat Log](Combat-Log)
@@ -55,30 +64,42 @@ The interface comes in ten languages. Choose yours with `/lang <code>`: `en`, `e
 - [Firearms](Firearms)
 - [Ammunition](Ammunition)
 - [Explosives](Explosives)
+- [Fireworks](Fireworks)
 - [Defences](Defences)
 - [Keypads](Keypads)
 - [Tent](Tent)
 - [Campfire & BBQ](Campfire-and-BBQ)
+- [Furniture](Furniture)
+- [Parachute](Parachute)
+- [Small Items](Small-Items)
 - [Scrap](Scrap)
 - [Radio](Radio)
 - [Watch](Watch)
 
-### Crafting
+### Crafting & living
 
 - [Combining](Combining)
 - [Constructing](Constructing)
 - [Workbench](Workbench)
 - [Machines](Machines)
+- [Gardening](Gardening)
+- [Fishing](Fishing)
+- [Trees & Wood](Trees-and-Wood)
 
-### World
+### Vehicles
 
 - [Vehicles](Vehicles)
 - [Fuel](Fuel)
 - [Repairing & Locks](Repairing-and-Locks)
+- [Vehicle Armour](Vehicle-Armour)
+
+### World
+
+- [World & Zones](World-and-Zones)
+- [Loot & Respawn](Loot-and-Respawn)
 - [Supply Drops](Supply-Drops)
+- [Houses & Trailers](Houses-and-Trailers)
+- [Area 69](Area-69)
 - [Code Hunt & Puzzles](Code-Hunt-and-Puzzles)
 - [Ladders & Ziplines](Ladders-and-Ziplines)
-- [Houses & Trailers](Houses-and-Trailers)
-- [Loot & Respawn](Loot-and-Respawn)
-
 Source and issue tracker: <https://github.com/VIRUXE/scavengesurvive-mta>

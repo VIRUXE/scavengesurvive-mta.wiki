@@ -73,7 +73,7 @@ Five masks and four bandanas go on the face slot, all size 1.
 
 ## Armour
 
-Armour carries a number of points, rolled between 25 and 99 when it is made, shown in its tile caption. A shot to the chest cuts the bleed depending on the ammunition's penetration and wears the points down. When they reach 0 the armour is spent. It does not protect against other body parts. See [Bleeding and Wounds](Bleeding-and-Wounds).
+Armour carries a number of points, rolled between 25 and 99 when it is made, shown in its tile caption. A shot to the chest cuts the bleed depending on the ammunition's penetration and wears the points down. When they reach 0 the armour is spent. It does not protect against other body parts. See [Armour](Armour) for the full rules and [Bleeding and Wounds](Bleeding-and-Wounds).
 
 ## Headshots knock gear off
 

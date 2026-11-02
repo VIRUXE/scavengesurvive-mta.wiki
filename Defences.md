@@ -7,7 +7,7 @@ Defences are the walls, doors and gates players build bases from. There are 11 k
 <!-- table:defences -->
 | Defence | Hit points | Size | Can be moved after placing |
 |:--|--:|--:|:--|
-| LargeFrame | 12 | 20 | no |
+| Large Frame | 12 | 20 | no |
 | Ship Door | 9 | 10 | yes |
 | Insulated Doorway | 7 | 10 | no |
 | Insulated Panel | 7 | 8 | no |
@@ -25,10 +25,21 @@ Defences are the walls, doors and gates players build bases from. There are 11 k
 ## Building
 
 1. Drop the defence item where you want it.
-2. Hold a **Screwdriver** to stand it upright (a wall or door) or a **Hammer** to lay it flat (a floor or ramp), and hold `F` on it for about 10 seconds. The [Construction skill](Skills) shortens this.
-3. The defence is built, and a nudge pad opens with a yellow arrow on the defence showing its **front**. Press `LALT` for the mouse, move away from the item and use the pad to slide and turn it a little (up to about 1.5 m from where it was built). Click Done to finish. See [Controls](Controls).
+2. Stand within 3 m of it, hold a **Screwdriver** to stand it upright (a wall or door) or a **Hammer** to lay it flat (a floor or ramp), and hold `F` on it for about 10 seconds. The [Construction skill](Skills) shortens this. Walking off or swapping tools before the time is up cancels the build.
+3. The defence is built (*Defence built*), and the nudge pad opens with a yellow arrow on the defence showing its **front**; see *Nudging into place* below.
 
 Hammer and Screwdriver lay the same item in different poses; once built, a defence stays in that pose until it is moved by a motor.
+
+## Nudging into place
+
+Right after a defence is built (and after most items are constructed on the ground, see [Constructing](Constructing)) a pad of eight buttons appears at the right of the screen, and you can shift the item a little:
+
+- `LALT` (the walk key) shows the mouse; the long button then reads *Move* and hides it again so you can walk.
+- `^`, `v`, `<` and `>` move the item 5 cm per click (hold the button to keep stepping); `L` and `R` turn it 2 degrees.
+- The item never goes further than 1.5 m from where it was built (*Too far from original build position*), and it does not move while anyone, you included, stands within 2.2 m of it (*Cannot move item with players nearby*; the other player is told to stand back). Step back first.
+- *Done* or `Enter` finishes (*Tweaking finished*). Dying, getting into a vehicle, clicking the pad from more than 10 m away, dropping or putting away an item, or opening the inventory ends it as well, and the item stays where it is.
+
+On a defence the yellow arrow shows its front: the side from which a Crowbar cannot take it down and a Motor or Keypad cannot be fitted. A Campfire and a Plot Pole open no pad.
 
 ## Taking one down
 
@@ -43,6 +54,12 @@ Defences that take a Motor: Metal Gate, Metal Panel, Small Metal Panel, Crate Do
 A Motor-fitted defence can then take a [Keypad](Keypads), which locks it behind a 4-digit code.
 
 The **Large Frame** is different: pressing `F` on it puts a covering panel over the frame or takes it off.
+
+## Plot Pole
+
+![Plot Pole](images/items/3221_drv_in_spkrs.png)
+
+A Plot Pole marks a claimed territory. Build it on the ground with a Screwdriver from a Gas Cylinder, a Fluctuator Unit, a Power Supply and a Receiver (20 seconds, see [Constructing](Constructing)). While it stands, everyone who comes within 20 m of it is told *Entering claimed territory*, and *Leaving claimed territory* on the way out. That is all the pole does today: it does not stop anyone from building, taking down or picking up anything inside the circle, so the defences still have to do the protecting. The claim lasts as long as the pole stands in the world; it ends when the pole is picked up (`F`, like any item) or dismantled with a Crowbar (30 seconds, the parts drop). The pole gets no nudge pad.
 
 ## Notes
 

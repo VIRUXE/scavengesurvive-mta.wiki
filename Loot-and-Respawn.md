@@ -13,14 +13,14 @@ Loot and vehicles do not reset when the server restarts. The world is kept in th
 
 ### Where and when a loot point rolls
 
-Loot lies at fixed loot points spread over seven loot zones (regions of the map). Points are not filled at server start. A point is rolled while a player is within 400 m of it (checked every 15 seconds, and when a player enters a new area), and only if all of these hold:
+Loot lies at about 11,000 fixed loot points spread over the seven zones of the map; which zone holds what, and where the military, police and medical points are, is on [World & Zones](World-and-Zones). Points are not filled at server start. A point is rolled while a player is within 400 m of it (checked every 15 seconds, and when a player enters a new area), and only if all of these hold:
 
 - its **cooldown** has passed (see below);
 - none of the items it spawned before are still there (all picked up, destroyed or rotted away);
 - its zone still has **allowance** to spawn items;
 - **no player is within 150 m** of the point. Loot therefore appears 150 to 400 m from you, never in front of you.
 
-A roll puts up to 6 items at the point, drawn from the point's loot table.
+A roll tries 3 to 5 slots at the point (3 at many of them), and each slot produces an item only with the point's own spawn chance, 5 to 35 % depending on the point and 20 % at a typical one. Most rolls therefore leave one item or nothing, a few leave several; the items are drawn from the point's loot table, each kind at most once per roll, and never more than 6.
 
 ### Cooldown
 
@@ -39,6 +39,14 @@ The result: a looted-out busy area stays thin for hours; the more the map is con
 ### Despawn
 
 Loot nobody touches disappears after 120 minutes. Picking an item up cancels its despawn timer. The items of a dead player's corpse also despawn after 120 minutes unless picked up. Destroyed, eaten or used-up items free their share at once.
+
+### What found items come with
+
+- A gun comes with a random magazine: at military and police loot points, in police and military vehicles and in the weapon drops, 30 % are empty, 20 % part-loaded and 50 % full; elsewhere a found gun is part-loaded at best ([Firearms](Firearms)).
+- A tin of ammunition is never full and never empty ([Ammunition](Ammunition)).
+- Bottles, cans and cartons hold a random amount of one of their liquids or turn up empty; a Gas Bottle holds 0.5 to 11 kg of propane.
+- Pills, Doctor's Bags and Auto-Injectors come with random contents ([Medical](Medical)).
+- A Heart Shaped Box found as loot has four items inside.
 
 ## Vehicles
 
@@ -75,7 +83,15 @@ A spawn point cools down for 6 hours, give or take up to a third (about 4 to 8 h
 
 These do not use the scarcity budget:
 
-- **Boxes, crates and bags** that are part of the map are refilled every 15 minutes at any spot that has lost its item, unless a player is within 60 m. See [Containers & Bags](Containers-and-Bags).
-- **Trees** felled with a [Chainsaw](Melee-Weapons) grow back 3 weeks later, including across restarts.
-- **Workbenches and other fixed machines** that are taken down come back; see [Workbench](Workbench) and [Machines](Machines).
+- **Boxes, crates and bags** that are part of the map (about 2,800 of them) are refilled every 15 minutes at any spot that has lost its item, unless a player is within 60 m. They come back filled: bin bags with rubbish, cartons and cardboard boxes with junk, crates with hardware, the fruit crate with fruit and the weapon crate with ammunition and now and then a weapon. See [Containers & Bags](Containers-and-Bags).
+- **Trees** felled with a Chainsaw grow back 3 weeks later, including across restarts; see [Trees & Wood](Trees-and-Wood).
+- **Workbenches, the scrapyard machines and the other fixed items** that are taken down or carried off are put back when the server restarts; see [World & Zones](World-and-Zones).
 - **Supply drops and weapons caches** follow their own timers and player counts and do not count against any zone capacity; see [Supply Drops](Supply-Drops).
+
+## Maps
+
+Density of the loot points, and every vehicle spawn point by group.
+
+![Maps](images/map/loot.png)
+
+![Maps](images/map/vehicles.png)

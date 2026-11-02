@@ -63,3 +63,9 @@ A separate Airstream is a vehicle: a caravan that can be hitched, driven away an
 - **Room.** The room is about 2 m wide and 6.5 m long. Items lying on its floor ride with it while hitched, and stay where they lie when it is dropped. If the Airstream blows up, everything inside goes with it.
 - **Gas Bottles** (![](images/items/20203_gas_bottle.png)). Two propane mounts sit on the A-frame at the front. With a Gas Bottle in hand press `F` at a free mount to fit it; with empty hands press `F` at a filled mount to take the bottle off. A trailer that has never been filled starts with none, one or both bottles, with a random amount of gas. Nothing inside burns that gas yet: a stove and a heater are planned.
 - **Abandoned.** Like any vehicle, an Airstream nobody has touched for a while is removed. Opening its door or standing in it counts as use.
+
+## Map
+
+Every enterable house, cabin and trailer.
+
+![Map](images/map/shelters.png)
