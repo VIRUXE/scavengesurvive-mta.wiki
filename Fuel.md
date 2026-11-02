@@ -16,6 +16,8 @@ A Petrol Can holds up to 20 litres. Cans are found as loot, most often in indust
 
 The pumps at the petrol stations around the map are the fuel outlets. Each has its own stock of fuel that runs down as people fill cans; it starts with some random amount, and a pump that is empty tells you so. Stocks are not refilled while the server runs.
 
+![A fuel station's pumps in San Fierro](images/places/fuel-station.png)
+
 To fill a can: stand within 2 m of a pump, hold the can in your hands and use the interact key (`F`). A progress bar shows the can filling until it is full (20 litres) or the pump is dry.
 
 ## Refuelling a vehicle

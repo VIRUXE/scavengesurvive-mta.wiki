@@ -14,6 +14,8 @@ Three machines turn junk into useful material: the Scrap Machine, the Refining M
 
 A Scrap Machine and a Refining Machine stand in the scrapyard in Whetstone, east of Mount Chiliad (in the Flint County zone, see [World & Zones](World-and-Zones)); if one is taken down or carried off it is put back when the server restarts. You can build your own with a Screwdriver from the parts listed on [Constructing](Constructing). The Refining Machine needs a large Metal Panel among its parts, which is what tells it apart from the Scrap Machine. A built machine can be taken down with a Crowbar and gives its parts back.
 
+![The two fixed machines in the Whetstone scrapyard](images/places/scrapyard.png)
+
 ## Using a machine
 
 - **Tap `F`** at the machine to open its container and load it. If it is running, you are told how long is left instead. The Refining Machine and Water Purifier refuse items they do not take.

@@ -4,6 +4,8 @@
 
 Area 69 is the fenced military base in the Bone County desert, north-east of Fort Carson; the map calls it the Restricted Area. Its gates and bunker doors are locked with keypads, and every keypad has its own 4-digit code, drawn anew every time the server starts. Nothing else on the map holds as much military loot: 56 of the map's 106 military loot points lie inside the base, most of them in the bunker below ground, next to medical and industrial points. How loot points refill is on [Loot & Respawn](Loot-and-Respawn).
 
+![The Area 69 perimeter, watchtowers and gate](images/places/area69-gate.png)
+
 ## The doors
 
 Walk up to a door's button and press `F` (*Activate gate* or *Activate door*): a keypad opens. The right code opens the door, and it stays open for everyone until the next server restart; from then on its button does nothing. A wrong code says *Incorrect passcode*, and a keypad takes one try every 2 seconds. Two consoles are keypads as well: their code does not open a door but shows a list of codes.

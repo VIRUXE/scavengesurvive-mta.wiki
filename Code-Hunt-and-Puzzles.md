@@ -17,6 +17,8 @@ Scattered around the map are gates, doors and locked places that open only when 
 
 In Queens, San Fierro, a lockup is closed behind a door with a keypad. The server makes up a new four-digit code every time it starts and hides four **Code** items around San Fierro, one digit each, at four of eight possible spots: Calton Heights, Paradiso (by the fixed barbecue), Esplanade North, Downtown, Queens, Doherty, Missionary Hill and Easter Bay Airport. The digit is part of the item's name, for example *Code (7)*. The spots change from one start to the next, and the Code items of an earlier code are removed from the world; one you carried off keeps its old digit and is of no use any more.
 
+![The Queens lockup from the street](images/places/queens-lockup.png)
+
 1. Collect the four Code items ([Inventory](Inventory)).
 2. Press `F` at the lockup's keypad (*Interact*) and enter the four digits. The order is not given, but with four known digits there are at most 24 orders to try; a wrong code is refused (*Incorrect passcode*), and the keypad takes one try every 2 seconds.
 3. The right code opens the lockup until the server restarts. The door button outside (*Go inside*) then takes you in, where a few loot points lie, and the button inside (*Leave*) takes you back out. Before the code is entered the door only tells you that it is electronically locked.
@@ -31,6 +33,8 @@ A gate and a door guard the radio station on the summit of Mount Chiliad.
 - The door's keypad is dead: `F` at the door (*Use*) with empty hands only says *The keypad seems broken*. A **Fuse Box** lies a few metres away. Hold it and press `F` at the door: the fuse box is used up, the keypad has power, and from then on `F` at the door opens and closes it.
 - Hold the **Battery** that lies there instead and the keypad shorts out: a shower of sparks, the keypad drops off its mount, and the door is dead until the server restarts.
 - Any other item in hand does nothing at the door.
+
+![The summit station and its gate](images/places/chiliad-station.png)
 
 ## The ranch and the quarry
 

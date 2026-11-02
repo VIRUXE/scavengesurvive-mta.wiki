@@ -4,6 +4,8 @@
 
 Buildings you can walk into. They are scenery that the map places in the world: you can enter them, shelter in them and fight in them, but they cannot be built, packed up or moved. For a shelter of your own see [Tent](Tent); for protecting a door see [Defences](Defences), [Keypads](Keypads) and [Repairing & Locks](Repairing-and-Locks).
 
+![A street of enterable town houses in East Beach](images/places/townhouse-street.png)
+
 ## Houses
 
 | Kind | Designs | Placed | Notes |
@@ -26,6 +28,8 @@ Buildings you can walk into. They are scenery that the map places in the world: 
 ## Trailers
 
 Nine kinds of trailer standing in the countryside are enterable. Each has panelled rooms, glazed windows with curtains, and a door that swings: walk into it to push it open. There is no lock on them.
+
+![A cluster of enterable trailers in Las Barrancas](images/places/trailer-park.png)
 
 | Region | Trailers |
 |:--|--:|
