@@ -2,7 +2,7 @@
 
 The whole of San Andreas is open: three cities, the countryside between them and the desert in the north. There are no safe areas. The server divides the map into seven **zones**; they decide how much loot each region may hold (see [Loot & Respawn](Loot-and-Respawn)) and name the places in chat announcements.
 
-![A farm in Flint County, one of the places across the open world](images/places/farm-silos.png)
+![Storage tanks and towers at an industrial complex in Flint County](images/places/farm-silos.png)
 
 <a href="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/zones.png" target="_blank" rel="noopener noreferrer" title="View full-size map; Ctrl/Cmd-click or middle-click to open in a new tab"><img src="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/zones.png" alt="The seven zones"></a>
 
