@@ -18,6 +18,10 @@ All keys can be rebound in the MTA settings, see [Controls](Controls). You canno
 
 The engine will not start with an empty tank or when the vehicle is badly broken (health under 300). Below 450 health the engine can cut out while you drive faster than 30 km/h, more often the worse the damage. With the engine running the tank slowly drains, quicker at speed and at each type's own consumption; an empty tank stops the engine.
 
+## EMPs and car batteries
+
+An [EMP](Explosives) switches engines off within 12 m. Its new battery effect also drains an installed Car Battery to 0% and turns the headlights off. The car cannot restart until you fit a charged replacement; taking the flat battery out and reinstalling it does not restore its charge. The flat charge survives a normal server restart. See [Explosives](Explosives) for the battery effect’s rollout status.
+
 ## Types and spawning
 
 Every vehicle belongs to a **group** (Civilian, Industrial, Medical, Military, Police or Unique), a **type** (car, truck, motorbike, pushbike, helicopter, plane or boat) and a size (small, medium or large). Spawn points are tied to a group and to the types and sizes allowed there. Each type has its own **spawn chance**: the percentage that a given vehicle is allowed when a spawn point picks it. Rare types such as the Rhino are almost never seen.
