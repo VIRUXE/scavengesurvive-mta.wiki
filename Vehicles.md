@@ -30,6 +30,10 @@ The **bonnet** of an unlocked vehicle opens and shuts with a tap of `F` at the f
 
 A Car Battery (size 2) keeps its charge while carried or lying about; a loose one found as loot holds 15 to 100 %. Swapping a flat battery for a charged one from another vehicle is the quick way to get a car going.
 
+## EMPs and car batteries
+
+An [EMP](Explosives) switches engines off within 12 m. Its new battery effect also drains an installed Car Battery to 0% and turns the headlights off. The car cannot restart until you fit a charged replacement; taking the flat battery out and reinstalling it does not restore its charge. The flat charge survives a normal server restart.
+
 ## Types and spawning
 
 Every vehicle belongs to a **group** (Civilian, Industrial, Medical, Military, Police or Unique), a **type** (car, truck, motorbike, pushbike, helicopter, plane or boat) and a size (small, medium or large). Spawn points are tied to a group and to the types and sizes allowed there. Each type has its own **spawn chance**: the percentage that a given vehicle is allowed when a spawn point picks it. Rare types such as the Rhino are almost never seen.
