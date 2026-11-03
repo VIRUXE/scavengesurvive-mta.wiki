@@ -63,6 +63,6 @@ Nothing else carries over: no items, no skills. Your account, language and passw
 
 The beaches a new character can wake up on.
 
-![Map](https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/spawns.png)
+<a href="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/spawns.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/spawns.png" alt="Map"></a>
 
 See also [Health](Health), [Combat Log](Combat-Log) and [Getting Started](Getting-Started).

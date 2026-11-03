@@ -64,4 +64,4 @@ A weapons cache is a crate of military gear that appears at once on the ground, 
 
 Supply drop landing points (stars) and weapon cache spots (dots).
 
-![Map](https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/drops.png)
+<a href="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/drops.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/drops.png" alt="Map"></a>

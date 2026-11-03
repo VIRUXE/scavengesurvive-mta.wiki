@@ -39,4 +39,4 @@ If the tank is already full you are told so; an empty can is refused. A full tan
 
 Fuel stations (yellow), with the workbenches and machines.
 
-![Map](https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/fixtures.png)
+<a href="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/fixtures.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/fixtures.png" alt="Map"></a>

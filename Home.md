@@ -19,7 +19,7 @@ Scavenge & Survive is a PvP survival game on a decayed San Andreas, where suppli
 
 The whole of San Andreas is open, divided into seven zones that decide how much loot each region holds; there are no safe areas. See [World & Zones](World-and-Zones) for the zones, the loot and the weather, and [Loot & Respawn](Loot-and-Respawn) for how the world refills.
 
-![Everything on one map](https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/overview.png)
+<a href="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/overview.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/overview.png" alt="Everything on one map"></a>
 
 ## Contents
 

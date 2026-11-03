@@ -14,7 +14,7 @@ Your character spawns at one of 14 spots at the water's edge, in random clothes.
 
 ![Combat Knife](images/items/335_knifecur.png) ![Antiseptic Bandage](images/items/11748_bandagepack1.png)
 
-![The beaches a new character can wake up on](https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/spawns.png)
+<a href="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/spawns.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/spawns.png" alt="The beaches a new character can wake up on"></a>
 
 ## 3. The screen
 
@@ -58,7 +58,7 @@ Nearly every vehicle you find is damaged, almost out of fuel, and half the time 
 
 The map is split into seven zones. The three cities hold most of the loot points (Los Santos about 4,000, San Fierro 3,200, Las Venturas 2,000), the countryside far fewer. Civilian points give tools, food, bags and pistols; industrial yards give tools, panels and petrol; medical, police and military points hold the good things and the crowds. Loot appears only 150 to 400 m away from any player, never in front of you, and a point refills about once an hour, so a busy street stays bare for a while. Supply drops are announced in chat and draw everyone. See [World & Zones](World-and-Zones), [Loot & Respawn](Loot-and-Respawn) and [Supply Drops](Supply-Drops).
 
-![Where the loot points are: the denser, the more spawn points nearby](https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/loot.png)
+<a href="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/loot.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/loot.png" alt="Where the loot points are: the denser, the more spawn points nearby"></a>
 
 ## 11. A first camp
 

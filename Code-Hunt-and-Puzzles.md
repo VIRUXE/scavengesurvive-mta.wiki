@@ -60,4 +60,4 @@ The quarry door leads into a cave world of its own. It holds no loot points, but
 
 The puzzle sites above ground.
 
-![Map](https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/puzzles.png)
+<a href="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/puzzles.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/puzzles.png" alt="Map"></a>

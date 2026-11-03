@@ -21,7 +21,7 @@ There are 14 ladders:
 
 The ladders and passages that belong to the puzzles (the ladder between the caves and Ganton, for example) are buttons instead, see [Code Hunt & Puzzles](Code-Hunt-and-Puzzles).
 
-![Every ladder and zipline](https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/features.png)
+<a href="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/features.png" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/features.png" alt="Every ladder and zipline"></a>
 
 ## Ziplines
 
