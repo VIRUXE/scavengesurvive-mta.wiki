@@ -20,7 +20,7 @@ The engine will not start with an empty tank or when the vehicle is badly broken
 
 ## EMPs and car batteries
 
-An [EMP](Explosives) switches engines off within 12 m. Its new battery effect also drains an installed Car Battery to 0% and turns the headlights off. The car cannot restart until you fit a charged replacement; taking the flat battery out and reinstalling it does not restore its charge. The flat charge survives a normal server restart. See [Explosives](Explosives) for the battery effect’s rollout status.
+An [EMP](Explosives) switches engines off within 12 m. Its new battery effect also drains an installed Car Battery to 0% and turns the headlights off. The car cannot restart until you fit a charged replacement; taking the flat battery out and reinstalling it does not restore its charge. The flat charge survives a normal server restart.
 
 ## Types and spawning
 
