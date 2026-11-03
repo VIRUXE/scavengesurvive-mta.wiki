@@ -138,4 +138,4 @@ Fuel tank is in litres, trunk in slots, spawn chance in percent.
 
 Every vehicle spawn point, coloured by group.
 
-![Map](images/map/vehicles.png)
+![Map](https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/vehicles.png)

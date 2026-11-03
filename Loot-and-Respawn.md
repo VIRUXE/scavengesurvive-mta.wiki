@@ -92,6 +92,6 @@ These do not use the scarcity budget:
 
 Density of the loot points, and every vehicle spawn point by group.
 
-![Maps](images/map/loot.png)
+![Maps](https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/loot.png)
 
-![Maps](images/map/vehicles.png)
+![Maps](https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/vehicles.png)

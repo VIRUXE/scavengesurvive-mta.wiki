@@ -74,4 +74,4 @@ A separate Airstream is a vehicle: a caravan that can be hitched, driven away an
 
 Every enterable house, cabin and trailer.
 
-![Map](images/map/shelters.png)
+![Map](https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/shelters.png)

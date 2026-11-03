@@ -4,7 +4,7 @@ The whole of San Andreas is open: three cities, the countryside between them and
 
 ![A farm in Flint County, one of the places across the open world](images/places/farm-silos.png)
 
-![The seven zones](images/map/zones.png)
+![The seven zones](https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/zones.png)
 
 ## The seven zones
 
@@ -22,7 +22,7 @@ The whole of San Andreas is open: three cities, the countryside between them and
 
 Every zone has a fixed set of loot points and may hold 2 items per point, so the cities are far richer than the countryside: Los Santos has about 4,000 loot points, San Fierro 3,200, Las Venturas 2,000, Red County 650, Bone County 550, Flint County 500 and Tierra Robada 180. How and when they fill is on [Loot & Respawn](Loot-and-Respawn).
 
-![Where the loot points are: the denser, the more spawn points nearby](images/map/loot.png)
+![Where the loot points are: the denser, the more spawn points nearby](https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/loot.png)
 
 Each point is of one kind, and the kind decides what it can hold:
 
@@ -65,7 +65,7 @@ A few items stand at fixed places. If one is taken down or carried off it is put
 | [Barbecue](Campfire-and-BBQ) | Paradiso, San Fierro |
 | Dildo | Come-A-Lot, Las Venturas |
 
-![Workbenches, machines and fuel stations](images/map/fixtures.png)
+![Workbenches, machines and fuel stations](https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/fixtures.png)
 
 The parts of the puzzles (Fuse Box, Battery, Hard Drive, Key) and the lockup's Code items are put back the same way; see [Code Hunt & Puzzles](Code-Hunt-and-Puzzles).
 
@@ -82,4 +82,4 @@ The parts of the puzzles (Fuse Box, Battery, Hard Drive, Key) and the lockup's C
 
 The fixed points of interest together; loot and vehicle spawns have maps of their own above.
 
-![Everything on one map](images/map/overview.png)
+![Everything on one map](https://raw.githubusercontent.com/wiki/VIRUXE/scavengesurvive-mta/images/map/overview.png)
