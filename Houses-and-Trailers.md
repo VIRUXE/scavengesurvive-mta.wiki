@@ -21,6 +21,8 @@ Buildings you can walk into. They are scenery that the map places in the world: 
 - *Weather:* it does not rain indoors.
 - *Contents:* a house is a bare shell with no furniture. Loot can lie inside, and what players drop or store there stays.
 
+<!-- shot:shot-house-interior -->
+
 **Old west house.** A wooden house with a plastered interior, plank floor and ceiling and an open front doorway.
 
 **Log cabins.** Six one-room cabins in a row beside the Flint County road. Each has its own swinging door and glazed windows.

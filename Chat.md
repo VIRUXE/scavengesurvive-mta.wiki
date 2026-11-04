@@ -13,6 +13,8 @@ Press `T` (MTA's chat key) to type. Every line you send goes out through your [r
 
 Typing the command alone switches your mode (`You turn your radio on to the global frequency.`); typing it with text sends that one line in that mode without switching. The radio panel's power and `global`/`freq` buttons switch modes as well: power off is local chat. Every login starts in global; your frequency is saved with your character.
 
+<!-- shot:shot-chat-radio -->
+
 - `/me <text>` sends an action line, `[Local] Name text`, to players within 40 m.
 - `/quiet` turns your global receiver off and on. Off hides every global line, including the ones from Discord; you can still send global lines.
 - `/freq <87.5-108.0>` tunes the radio, `/radio` opens the panel, `/chatinfo` shows this in game.

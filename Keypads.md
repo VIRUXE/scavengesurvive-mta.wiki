@@ -18,6 +18,8 @@ Press `F` on the defence. Type the code and press `>`: *Moving defence, please s
 
 The screen has 12 buttons: the digits, `C` (delete the last digit) and `>` (enter). You can click them with the mouse, or type the digits on the keyboard or numpad and use `Backspace` and `Enter`. `Escape` closes it.
 
+<!-- shot:shot-keypad -->
+
 You cannot guess quickly. After a wrong code the keypad ignores you for 2 seconds, and every fifth wrong code in a row makes that wait 6 seconds. A correct code resets the count.
 
 Taking the defence down with a Crowbar from the back removes the motor and the keypad with it.

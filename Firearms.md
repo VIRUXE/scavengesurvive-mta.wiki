@@ -49,6 +49,8 @@ Every firearm takes one **calibre** of [ammunition](Ammunition). A gun holds a m
 
 A hit opens a wound whose bleed rate depends on the bullet's speed when it arrives, so it falls off with distance:
 
+<!-- shot:shot-combat-tracers -->
+
 `speed = muzzle velocity - distance ^ (1 - muzzle velocity / 11300)`
 
 `bleed = calibre rate x speed / 1000 x ammo bleed multiplier`

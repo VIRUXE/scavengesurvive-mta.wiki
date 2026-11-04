@@ -9,6 +9,8 @@ Open the inventory with `H` (rebindable in MTA's key settings). It is the screen
 - **Right:** six gear tiles, `HEAD`, `FACE`, `HAND`, `HOLSTER`, `TORSO` and `BACK`, each with a live, turning 3D model of the item in it and its name below (`<EMPTY>` otherwise). The `HAND` tile shows what you hold with its size, such as `(03) MEAT (UNCOOKED)`; `TORSO` shows the armour's points, `ARMOUR (73)`. Click a filled tile to take the item off, click an empty tile while holding a matching item to put it on, click `HAND` to put the held item away, and click `BACK` to switch to the contents of the worn bag. See [Clothes & Hats](Clothes-and-Hats), [Armour](Armour) and [Holster](Holster).
 - Extra rows at the bottom of the list: your worn bag (`Small Bag >`, `Backpack >` ...), `Skills` (see [Skills](Skills)) and `Radio` (see [Radio](Radio)). Opening a vehicle trunk or a container shows its contents next to yours, with `My Inventory >` to switch back.
 
+<!-- shot:shot-inventory -->
+
 ## Capacity
 
 Your inventory has **6 slots**. Every item takes as many slots as its size (a size 3 item takes 3 slots); see [Item Sizes](Item-Sizes) and [Item Catalogue](Item-Catalogue). Items too big to put away, such as large crates, can only be carried in your hands, a vehicle or a box.

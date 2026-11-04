@@ -2,15 +2,20 @@
 
 **Start here**
 - [Getting Started](Getting-Started)
+- [Joining the Server](Joining-the-Server)
 - [FAQ](FAQ)
 - [Account & Login](Account-and-Login)
+- [Languages](Languages)
 - [Controls](Controls)
 - [HUD](HUD)
 - [Commands](Commands)
 - [Chat](Chat)
+- [Voice](Voice)
+- [Discord](Discord)
 - [Death](Death)
 - [Fair Play](Fair-Play)
 - [Reports & Bans](Reports-and-Bans)
+- [Changes from the Original](Changes-from-the-Original)
 
 **Character**
 - [Health](Health)
@@ -22,6 +27,7 @@
 - [Inventory](Inventory)
 - [Holster](Holster)
 - [Clothes & Hats](Clothes-and-Hats)
+- [Masks](Masks)
 - [Armour](Armour)
 - [Aimshout](Aimshout)
 - [Surrender & Disarm](Surrender-and-Disarm)
@@ -63,11 +69,16 @@
 - [Fuel](Fuel)
 - [Repairing & Locks](Repairing-and-Locks)
 - [Vehicle Armour](Vehicle-Armour)
+- [Driver's Dashboard](Drivers-Dashboard)
+- [Car Batteries & Starters](Car-Batteries-and-Starters)
+- [Bobcat Salvage Parts](Bobcat-Salvage-Parts)
+- [Trailers & Towing](Trailers-and-Towing)
 
 **World**
 - [World & Zones](World-and-Zones)
 - [Loot & Respawn](Loot-and-Respawn)
 - [Supply Drops](Supply-Drops)
+- [Weapons Caches](Weapons-Caches)
 - [Houses & Trailers](Houses-and-Trailers)
 - [Area 69](Area-69)
 - [Code Hunt & Puzzles](Code-Hunt-and-Puzzles)

@@ -45,6 +45,8 @@ Rain matters: a campfire burns out fast in it ([Campfire & BBQ](Campfire-and-BBQ
 
 The in-game clock follows the real clock of the server: one game minute per real minute, a full day and night every 24 hours. Nothing speeds it up.
 
+<!-- shot:shot-weather-night -->
+
 ## Where you spawn
 
 A new character wakes up at one of 14 spots at the water's edge, from the ocean shore west of San Fierro round to the south coast of Flint County and on the inland shores of Red County, Tierra Robada and Bone County, never the same one twice in a row. The map of them and what you start with are on [Death](Death).

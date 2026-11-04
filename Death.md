@@ -17,6 +17,8 @@ You have one character. When its [health](Health) reaches 0 it dies for good: ev
 3. A **body** is left where you died: a Torso item carrying your name and the cause of death (below).
 4. Dropped items disappear after 120 minutes if nobody picks them up, like any loot (see [Loot & Respawn](Loot-and-Respawn)). Anyone can take them, including whoever killed you. Your blood trail stays behind for a while too.
 
+<!-- shot:shot-death-screen -->
+
 Clicking `>Play Again<` creates your next character. Your [skills](Skills) are gone with the old one.
 
 ## The body

@@ -14,6 +14,8 @@ A workbench is a work table with a 16-slot container. It is where the complex it
 4. You turn to the bench and work for 3.6 seconds per ingredient (shortened by [skill](Skills)). Taking an item out of the bench while you work cancels the craft.
 5. The ingredients are used up and the result lies on top of the workbench.
 
+<!-- shot:shot-crafting-window -->
+
 Making things trains the skill named after the result.
 
 ## Finding and building one

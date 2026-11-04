@@ -12,6 +12,8 @@ Campfires and barbecues cook food. Food that can be cooked (the Food table on [F
 
 **Cooking:** hold a food item and press `F` at the fire. The food is placed on it and cooks for 1 minute. Once cooked, empty hands take it off the fire (not before it finishes). One food at a time cooks on a campfire.
 
+<!-- shot:shot-campfire-cooking -->
+
 **Burning out:** a campfire burns for 10 minutes. In rain it burns for only 2 minutes, and 60 % of the time it fizzles out at once. When it goes out it leaves 3 Burnt Logs (or 3 Wood Logs if the rain put it out right away). A campfire cannot be picked up.
 
 ## Barbecue (BBQ)

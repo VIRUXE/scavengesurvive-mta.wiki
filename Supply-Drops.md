@@ -12,6 +12,8 @@ A crate falls from the sky onto a preset spot on the map. The chat announces it 
 
 The crate trails smoke as it falls; the drop takes between two and a half and five minutes, less where the landing spot is high. Anyone standing where it lands is pushed clear, and the spot keeps smoking for 3 minutes. Once down the crate carries a floating *Supply Crate* label and stays where it landed until the next supply drop replaces it (contents and all); it survives a server restart.
 
+<!-- shot:shot-supply-drop-live -->
+
 Walk up to the crate (within about 3 m) and press `F` to open its 32 slots. A drop holds 4 to 19 items rolled from its type's table; anything that does not fit is left out.
 
 ### Types

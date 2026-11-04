@@ -2,6 +2,8 @@
 
 The screen shows only what your character would know: there is no map, no money, no wanted level and no GTA clock. The HUD appears once your character has spawned and is hidden on the death screen.
 
+<!-- shot:shot-hero-gameplay -->
+
 ## Top right
 
 - **Health bar**: GTA's own red bar, filled to your [health](Health).

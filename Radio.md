@@ -16,6 +16,8 @@ Frequencies run from 87.5 to 108.0 MHz, and the default is 98.12. Two radios hea
 
 Open the panel with `/radio`, from the **Radio** row at the bottom of your [inventory](Inventory), or by pressing `R` in a vehicle (with a reloadable firearm in hand, hold `R` for a moment; a tap reloads). Close it with Escape or the Close button.
 
+<!-- shot:shot-radio-panel -->
+
 - The two red **knobs** at the sides tune the frequency down and up by 0.5.
 - Click the **frequency** to type one; the mouse wheel over it fine-tunes by 0.01.
 - The **global / freq** button switches between the global channel and your frequency.

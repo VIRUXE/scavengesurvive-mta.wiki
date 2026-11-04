@@ -39,6 +39,8 @@ With empty hands, tap `F` at the Welder to take its **torch** (*Take torch*; hol
 
 With the torch in hand press `F` at the trailer: the nearest attached panel within 1.6 m is welded on. The hold takes 8 seconds, shorter with the Repair [skill](Skills) (welding does not train it). Each weld burns 0.44 kg of gas per hit point the defence type can take (the table above) and 5 fuel from the Generator. Too little gas says *The gas hooked up to the Welder has too little left for this defence*; a missing generator *The Welder needs a fuelled Generator within 8 metres*.
 
+<!-- shot:shot-welding -->
+
 ## Fortified
 
 - The door alone has 1 hitpoint. Every welded panel adds its hitpoints to the door.
